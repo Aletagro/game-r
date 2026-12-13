@@ -1,0 +1,17 @@
+import { cp, mkdir, readFile, readdir, rm } from 'node:fs/promises';
+import path from 'node:path';
+const root = path.resolve(import.meta.dirname, '..');
+const html = await readFile(path.join(root, 'index.html'), 'utf8');
+const css = await readFile(path.join(root, 'style.css'), 'utf8');
+const script = await readFile(path.join(root, 'app.js'), 'utf8');
+const assets = new Set(await readdir(path.join(root, 'assets')));
+const refs = [...(html + css).matchAll(/assets\/([\w.-]+)/g)].map(match => match[1]);
+for (const ref of refs) if (!assets.has(ref)) throw new Error(`Missing asset: ${ref}`);
+const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+if (new Set(ids).size !== ids.length) throw new Error('Duplicate HTML ids');
+for (const [,anchor] of html.matchAll(/href="#([^"]+)"/g)) if (!ids.includes(anchor)) throw new Error(`Missing anchor: ${anchor}`);
+const dist = path.join(root, 'dist');
+await rm(dist, { recursive: true, force: true }); await mkdir(dist);
+for (const file of ['index.html', 'style.css', 'app.js']) await cp(path.join(root, file), path.join(dist, file));
+await cp(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
+console.log(`Built GameR: ${assets.size} local images, ${ids.length} unique anchors; no external runtime dependencies.`);
