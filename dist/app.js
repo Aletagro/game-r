@@ -1,0 +1,8 @@
+const form=document.querySelector('#brief-form');
+const summary=document.querySelector('#summary');
+function brief(){const d=new FormData(form);return `${d.get('purpose')} · ${d.get('format')} · ${d.get('quantity')}`}
+function update(){summary.textContent=brief();document.querySelector('#copy').textContent='Скопировать бриф'}
+form.addEventListener('input',update);update();
+form.addEventListener('submit',async e=>{e.preventDefault();const text=`Здравствуйте, GameR! Хочу обсудить настольную игру.\n${brief()}${document.querySelector('#idea').value.trim()?'\nИдея: '+document.querySelector('#idea').value.trim():''}`;try{await navigator.clipboard.writeText(text);document.querySelector('#copy').textContent='Бриф скопирован!'}catch{const area=document.createElement('textarea');area.value=text;form.append(area);area.select();const ok=document.execCommand('copy');area.remove();document.querySelector('#copy').textContent=ok?'Бриф скопирован!':'Выделите и скопируйте текст ниже';if(!ok){summary.textContent=text;summary.style.whiteSpace='pre-line'}}});
+document.querySelectorAll('[data-purpose]').forEach(a=>a.addEventListener('click',()=>{Array.from(form.elements.purpose).find(i=>i.value===a.dataset.purpose).checked=true;update()}));
+const faces=['⚀','⚁','⚂','⚃','⚄','⚅'];const prompts=['Начните с истории. О чём ваша игра?','Два брата — одна команда. Теперь ваш ход!','Карты, поле или что-то новое?','Первое правило: должно быть интересно.','Хорошая идея заслуживает прототипа.','Шесть! Самое время придумать свою игру.'];document.querySelector('#roll').addEventListener('click',()=>{const n=Math.floor(Math.random()*6);document.querySelector('#dieface').textContent=faces[n];document.querySelector('#dice-note').textContent=prompts[n]});
