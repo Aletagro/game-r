@@ -30,8 +30,8 @@ test('the QR really decodes to the public mini-game entry point',async()=>{
  assert.ok(decoded,'QR must be readable');assert.equal(decoded.data,data.publicUrl);
 });
 test('the built mini-game is self-contained and included in the deploy file list',async()=>{
- for(const file of ['index.html','style.css','app.js','core.js','data.js'])assert.ok((await stat(path.join(root,'dist/fruktozavriki',file))).size>0);
- const index=await readFile(path.join(root,'dist/fruktozavriki/index.html'),'utf8');assert.match(index,/app\.js\?v=/);assert.match(index,/style\.css\?v=/);
- const app=await readFile(path.join(root,'dist/fruktozavriki/app.js'),'utf8');assert.match(app,/data\.js\?v=/);assert.match(app,/core\.js\?v=/);
+ for(const file of ['index.html','style.css','bundle.js'])assert.ok((await stat(path.join(root,'dist/fruktozavriki',file))).size>0);
+ const index=await readFile(path.join(root,'dist/fruktozavriki/index.html'),'utf8');assert.match(index,/bundle\.js\?v=/);assert.match(index,/style\.css\?v=/);
+ assert.doesNotMatch(await readFile(path.join(root,'dist/fruktozavriki/bundle.js'),'utf8'),/^(?:import|export)\b/m);
  const {collectFiles}=await import('./deploy-core.mjs');const files=await collectFiles(path.join(root,'dist'));assert.ok(files.some(f=>f.key==='fruktozavriki/index.html'&&f.phase===2));assert.ok(files.every(f=>!f.key.includes('.env')));
 });

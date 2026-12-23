@@ -121,22 +121,46 @@ function briefText() {
   const data = new FormData(briefForm);
   return `${data.get('purpose')} · ${data.get('format')} · ${data.get('quantity')}`;
 }
-function updateBrief() { $('#brief-summary').textContent = briefText(); $('#copy-feedback').textContent = ''; $('#copy-brief').textContent = 'Скопировать карточку идеи'; $('#manual-copy')?.remove(); $('#manual-copy-label')?.remove(); }
+function briefMessage() {
+  const idea = $('#idea-text').value.trim();
+  return `Здравствуйте, GameR! Хочу обсудить настольную игру.\n${briefText()}${idea ? '\nМоя история: ' + idea : ''}`;
+}
+// Telegram opens a chat with the text already typed in. A very long link may be rejected, so then the text is only copied.
+const telegramURL = 'https://t.me/KrolikRukosuev';
+const maxLinkText = 6000;
+function fitsTelegramLink() { return encodeURIComponent(briefMessage()).length <= maxLinkText; }
+function updateBrief() {
+  $('#brief-summary').textContent = briefText(); $('#copy-feedback').textContent = ''; $('#copy-brief').textContent = 'Скопировать карточку идеи'; $('#manual-copy')?.remove(); $('#manual-copy-label')?.remove();
+  $('#send-telegram').href = fitsTelegramLink() ? `${telegramURL}?text=${encodeURIComponent(briefMessage())}` : telegramURL;
+}
 briefForm.addEventListener('input', updateBrief); updateBrief();
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {
+    const fallback = document.createElement('textarea'); fallback.value = text; fallback.style.position = 'fixed'; fallback.style.opacity = '0'; document.body.append(fallback); fallback.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch { copied = false; }
+    fallback.remove(); return copied;
+  }
+}
+function showManualCopy(text) {
+  $('#copy-feedback').textContent = 'Браузер не разрешил копирование. Выделите текст карточки ниже и скопируйте вручную.';
+  if (!$('#manual-copy')) { const label = document.createElement('label'); label.id = 'manual-copy-label'; label.htmlFor = 'manual-copy'; label.textContent = 'Текст вашей карточки'; const area = document.createElement('textarea'); area.id = 'manual-copy'; area.readOnly = true; briefForm.append(label, area); }
+  $('#manual-copy').value = text;
+}
+// The links open the chat themselves; the card is also copied so it can be pasted there.
+$('#send-telegram').addEventListener('click', async () => {
+  const text = briefMessage(), prefilled = fitsTelegramLink();
+  if (await copyText(text)) $('#copy-feedback').textContent = prefilled ? 'Карточка уже в сообщении. Если поле пустое, вставьте её: мы скопировали текст.' : 'Карточка скопирована. Вставьте её в чат с Антоном.';
+  else if (!prefilled) showManualCopy(text);
+});
+$('#send-vk').addEventListener('click', async () => {
+  const text = briefMessage();
+  if (await copyText(text)) $('#copy-feedback').textContent = 'Карточка скопирована. Вставьте её в сообщение Антону.';
+  else showManualCopy(text);
+});
 briefForm.addEventListener('submit', async event => {
   event.preventDefault();
-  const idea = $('#idea-text').value.trim();
-  const text = `Здравствуйте, GameR! Хочу обсудить настольную игру.\n${briefText()}${idea ? '\nМоя история: ' + idea : ''}`;
-  let copied = false;
-  try { await navigator.clipboard.writeText(text); copied = true; } catch {
-    const fallback = document.createElement('textarea'); fallback.value = text; fallback.style.position = 'fixed'; fallback.style.opacity = '0'; document.body.append(fallback); fallback.select();
-    try { copied = document.execCommand('copy'); } catch { copied = false; }
-    fallback.remove();
-  }
-  if (copied) { $('#copy-brief').textContent = 'Карточка скопирована'; $('#copy-feedback').textContent = 'Готово! Теперь отправьте её нам по номеру ниже.'; }
-  else {
-    $('#copy-feedback').textContent = 'Браузер не разрешил копирование. Выделите текст карточки ниже и скопируйте вручную.';
-    if (!$('#manual-copy')) { const label = document.createElement('label'); label.id = 'manual-copy-label'; label.htmlFor = 'manual-copy'; label.textContent = 'Текст вашей карточки'; const area = document.createElement('textarea'); area.id = 'manual-copy'; area.readOnly = true; briefForm.append(label, area); }
-    $('#manual-copy').value = text; $('#manual-copy').focus(); $('#manual-copy').select();
-  }
+  const text = briefMessage();
+  if (await copyText(text)) { $('#copy-brief').textContent = 'Карточка скопирована'; $('#copy-feedback').textContent = 'Готово! Теперь отправьте её нам в удобном мессенджере.'; }
+  else { showManualCopy(text); $('#manual-copy').focus(); $('#manual-copy').select(); }
 });

@@ -1,7 +1,8 @@
-import {readFile,writeFile,mkdir,cp,readdir} from 'node:fs/promises';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import QRCode from 'qrcode';
+import {writeBundle} from './bundle.mjs';
 const root=path.resolve(import.meta.dirname,'..');
 export async function buildMini(dist){
   const source=JSON.parse(await readFile(path.join(root,'content/mini-source.json'),'utf8'));
@@ -15,16 +16,11 @@ export async function buildMini(dist){
   await writeFile(path.join(sourceDirectory,'data.js'),code);
   const qrPath=path.join(root,'assets/mini/qr.png');
   await QRCode.toFile(qrPath,source.public_url,{width:492,margin:4,errorCorrectionLevel:'M',color:{dark:'#173d2b',light:'#ffffff'}});
-  const files=await readdir(sourceDirectory);let versionContent='';
-  for(const file of files)if(/\.(?:js|css)$/.test(file))versionContent+=await readFile(path.join(sourceDirectory,file),'utf8');
+  const script=await writeBundle(sourceDirectory),css=await readFile(path.join(sourceDirectory,'style.css'),'utf8'),versionContent=script+css;
   const version=createHash('sha256').update(versionContent).digest('hex').slice(0,10);
   const target=path.join(dist,'fruktozavriki');await mkdir(target,{recursive:true});
-  for(const file of ['style.css','app.js','core.js','data.js']){
-    let contents=await readFile(path.join(sourceDirectory,file),'utf8');
-    if(file==='app.js')contents=contents.replace("'./data.js'",`'./data.js?v=${version}'`).replace("'./core.js'",`'./core.js?v=${version}'`);
-    await writeFile(path.join(target,file),contents);
-  }
-  const html=(await readFile(path.join(sourceDirectory,'index.html'),'utf8')).replace('href="style.css"',`href="style.css?v=${version}"`).replace('src="app.js"',`src="app.js?v=${version}"`);
+  await writeFile(path.join(target,'style.css'),css);await writeFile(path.join(target,'bundle.js'),script);
+  const html=(await readFile(path.join(sourceDirectory,'index.html'),'utf8')).replace('href="style.css"',`href="style.css?v=${version}"`).replace('src="bundle.js"',`src="bundle.js?v=${version}"`);
   await writeFile(path.join(target,'index.html'),html);
   console.log(`Mini-game: 372 named hybrids, local QR generated; version ${version}.`);
 }

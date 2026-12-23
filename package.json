@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node --check app.js && node --check fruktozavriki/app.js && node --check fruktozavriki/core.js && node scripts/build.mjs",
+    "check": "node --check app.js && node --check fruktozavriki/app.js && node --check fruktozavriki/core.js && node --check play/app.js && node --check play/engine.js && node --check play/bots.js && node scripts/build.mjs",
     "dev": "node scripts/serve.mjs",
     "deploy": "npm run check && node scripts/deploy.mjs",
     "deploy:preview": "npm run check && node scripts/deploy.mjs --dry-run",
     "test:deploy": "node --test scripts/deploy.test.mjs",
-    "test:mini": "node --test scripts/mini.test.mjs"
+    "test:mini": "node --test scripts/mini.test.mjs",
+    "test:play": "node --test scripts/play.test.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1189.0"

@@ -105,6 +105,9 @@ async function showResult(day,month,{updateURL=true,scroll=true}={}){
   try{
     const canvas=await drawCard(hybrid,day,month);if(ticket!==state.render||state.step!=='result')return;
     $('#result-card').getContext('2d').drawImage(canvas,0,0);$('#result-card').setAttribute('aria-label',`Твоя карточка — ${hybrid.name}`);
+    if(location.protocol==='file:'){ // Браузер не отдаёт картинку со страницы, открытой с диска: карточку показываем, но сохранить её можно только на сайте.
+      $('.card-stage').classList.remove('is-loading');$('#card-loading').hidden=true;$('#copy-link').disabled=false;announce('Скачать карточку и поделиться ею можно на сайте.');return;
+    }
     const blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error('PNG failed')),'image/png'));
     if(ticket!==state.render||state.step!=='result')return;
     state.blob=blob;state.file=new File([blob],`fruktozavrik-${String(day).padStart(2,'0')}-${String(month).padStart(2,'0')}.png`,{type:'image/png'});

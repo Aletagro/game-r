@@ -171,3 +171,21 @@
 .mini-teaser-art img:first-child{left:0;top:0;transform:rotate(-12deg)}
 .mini-teaser-art img:last-child{right:0;bottom:0;transform:rotate(12deg)}
 @media(max-width:760px){.mini-teaser{grid-template-columns:minmax(0,1fr);gap:30px}.mini-teaser h2{font-size:44px}.mini-teaser-copy>p:not(.eyebrow){font-size:16px}.mini-teaser-art{height:280px;width:100%;max-width:420px;margin:auto}.mini-teaser-art img{height:230px;border-width:6px}}
+
+.brief-send{display:grid;gap:10px}
+.button.outline{border:1px solid var(--ink)}
+.button.outline:hover{background:var(--ink);color:var(--paper)}
+.copy-link{justify-self:center;min-height:44px;padding:0 8px;border:0;background:none;font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.copy-link:hover{color:var(--red)}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.contact-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid #ffffff50;border-radius:3px;font-size:16px}
+.contact-links a:hover{background:var(--red);border-color:var(--red)}
+
+.play-teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6%;align-items:center;background:#2a0b23;color:#f8ecd2;overflow:hidden}
+.play-teaser .eyebrow{color:#cdf02a}
+.play-teaser-copy>p:not(.eyebrow){color:#dcbfd2;font-size:18px}
+.play-teaser-button{margin-top:14px;background:#cdf02a;color:#2b0a22}.play-teaser-button:hover{background:#e0ff4d}
+.play-teaser-art{position:relative;height:430px}
+.play-teaser-art img{position:absolute;left:50%;top:6%;height:84%;width:auto;max-width:none;aspect-ratio:2/3;border-radius:16px;box-shadow:0 20px 50px #0009}
+.play-teaser-art img:nth-child(1){transform:translateX(-100%) rotate(-13deg)}.play-teaser-art img:nth-child(2){transform:translateY(4%) rotate(12deg)}.play-teaser-art img:nth-child(3){transform:translate(-50%,-3%) rotate(-1deg)}
+@media(max-width:760px){.play-teaser{grid-template-columns:minmax(0,1fr);gap:30px}.play-teaser h2{font-size:44px}.play-teaser-copy>p:not(.eyebrow){font-size:16px}.play-teaser-art{height:290px}}
