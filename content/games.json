@@ -1,0 +1,210 @@
+{
+  "ural": {
+    "title": "Урал",
+    "source_folder": "Урал",
+    "kicker": "СКАЗЫ, ГОРЫ И ТАЙНЫ",
+    "description": "Мир уральских сказов: герои, самоцветы, мастерские и тайные тропы. Иллюстрации и оформление игры «Урал».",
+    "images": [
+      {
+        "source": "Снимок экрана — 2026-12-13 в 15.06.15.png",
+        "asset": "assets/games/ural/cover.webp",
+        "caption": "Урал — образ игрового мира"
+      },
+      {
+        "source": "12.png",
+        "asset": "assets/games/ural/forest.webp",
+        "caption": "Лесная тропа"
+      },
+      {
+        "source": "14.png",
+        "asset": "assets/games/ural/traveler.webp",
+        "caption": "Ермак и лебеди"
+      },
+      {
+        "source": "Мастер.png",
+        "asset": "assets/games/ural/craftsman.webp",
+        "caption": "Данила-Мастер"
+      },
+      {
+        "source": "20.png",
+        "asset": "assets/games/ural/workbench.webp",
+        "caption": "Работа над каменным узором"
+      },
+      {
+        "source": "12 3.png",
+        "asset": "assets/games/ural/heroine.webp",
+        "caption": "Героиня уральской истории"
+      },
+      {
+        "source": "17.png",
+        "asset": "assets/games/ural/meeting.webp",
+        "caption": "Встреча в мастерской"
+      },
+      {
+        "source": "18 2.png",
+        "asset": "assets/games/ural/fire.webp",
+        "caption": "Огненная пещера"
+      },
+      {
+        "source": "18.png",
+        "asset": "assets/games/ural/manuscript.webp",
+        "caption": "Рукопись при свете огней"
+      },
+      {
+        "source": "2.png",
+        "asset": "assets/games/ural/stone-city.webp",
+        "caption": "Каменный город"
+      },
+      {
+        "source": "22.png",
+        "asset": "assets/games/ural/artisan.webp",
+        "caption": "Искусство мастерицы"
+      },
+      {
+        "source": "24.png",
+        "asset": "assets/games/ural/mountain-path.webp",
+        "caption": "На горной тропе"
+      },
+      {
+        "source": "6.png",
+        "asset": "assets/games/ural/journey.webp",
+        "caption": "Путь над рекой"
+      },
+      {
+        "source": "7.png",
+        "asset": "assets/games/ural/cave.webp",
+        "caption": "Свет в подземной пещере"
+      }
+    ]
+  },
+  "masters": {
+    "title": "Урал. Горные мастера",
+    "source_folder": "Урал. Горные Мастера",
+    "kicker": "МАСТЕРСКАЯ, КАМНИ И ХАРАКТЕРЫ",
+    "description": "Самостоятельная игра из уральского мира. Обложка, мастерская и персонаж из материалов «Горных мастеров».",
+    "images": [
+      {
+        "source": "Горные Мастера.png",
+        "asset": "assets/games/masters/cover.webp",
+        "caption": "Урал. Горные мастера — оформление игры"
+      },
+      {
+        "source": "12 2.png",
+        "asset": "assets/games/masters/workshop.webp",
+        "caption": "За рабочим столом мастера"
+      },
+      {
+        "source": "18 3.png",
+        "asset": "assets/games/masters/character.webp",
+        "caption": "Персонаж «Горных мастеров»"
+      }
+    ]
+  },
+  "places": {
+    "title": "Урал. Бажовские места",
+    "source_folder": "Урал. Бажовские Места",
+    "kicker": "СКАЗОЧНЫЕ МЕСТА И ИХ ГЕРОИ",
+    "description": "Свой маршрут по уральскому миру: игровое поле, сказочные образы и персонажи «Бажовских мест».",
+    "images": [
+      {
+        "source": "Бажовские Места.png",
+        "asset": "assets/games/places/cover.webp",
+        "caption": "Урал. Бажовские места — оформление игры"
+      },
+      {
+        "source": "Урал_Путешественники_Поле.png",
+        "asset": "assets/games/places/board.webp",
+        "caption": "Игровое поле «Бажовских мест»"
+      },
+      {
+        "source": "26.png",
+        "asset": "assets/games/places/dragon-eye.webp",
+        "caption": "Отражение мира в драконьем глазу"
+      },
+      {
+        "source": "9.png",
+        "asset": "assets/games/places/heroine.webp",
+        "caption": "Героиня «Бажовских мест»"
+      },
+      {
+        "source": "Демидов.png",
+        "asset": "assets/games/places/demidov.webp",
+        "caption": "Демидов — персонаж игры"
+      }
+    ]
+  },
+  "kingdom": {
+    "title": "Квадратное королевство",
+    "source_folder": "Квадратное Королевство",
+    "kicker": "КИДАЙ, РИСУЙ И ПРИДУМЫВАЙ",
+    "description": "Семейная тетрадь-игра с кубиками и стираемыми фломастерами. Яркие герои и простые правила для совместной партии.",
+    "images": [
+      {
+        "source": "CHQ7KaHTin4.jpg",
+        "asset": "assets/games/kingdom/cover.webp",
+        "caption": "Квадратное королевство"
+      },
+      {
+        "source": "7ssznIAOGoM.jpg",
+        "asset": "assets/games/kingdom/character-card.webp",
+        "caption": "Карточка персонажа и его способности"
+      },
+      {
+        "source": "Снимок экрана — 2026-12-13 в 15.25.42.png",
+        "asset": "assets/games/kingdom/characters.webp",
+        "caption": "Герои Квадратного королевства"
+      }
+    ]
+  },
+  "fruits": {
+    "title": "Фруктозаврики",
+    "source_folder": "Фруктозаврики",
+    "kicker": "ФРУКТЫ С ДОИСТОРИЧЕСКИМ ХАРАКТЕРОМ",
+    "description": "Мир, в котором фрукты превращаются в забавных динозавров. Оформление и игровые карточки с собственными именами и характерами.",
+    "images": [
+      {
+        "source": "MnPPoZsMYxdbsPC7WK0iCOcYNAt9crsLhhWOxzN3oe_H6tKXSOlDF3Kdsz2XKcUo-Fp_eRQX.jpg",
+        "asset": "assets/games/fruits/cover.webp",
+        "caption": "Фруктозаврики — оформление игры"
+      },
+      {
+        "source": "3tnoaX2-CH_VxpAlH0md1I70_-3xh22bxRDq9_Gan9229BDCY7sGpXqzk-Hr173zzwPU-M1vr8NIItm9BuXoSIWcOXypbw.jpg",
+        "asset": "assets/games/fruits/apple-dino.webp",
+        "caption": "Яблозаврик"
+      },
+      {
+        "source": "ZUNs6R0MbV0PgxrimOmCKm_EHz-lIsFKyQAq6x0gStIHNfEeRf8tXOPdWnvwPsJBpvRJhVHqsYAh3mZBySaidYi439V6uw.jpg",
+        "asset": "assets/games/fruits/peach-dino.webp",
+        "caption": "Персиконда"
+      },
+      {
+        "source": "yh3SbDPlsg9fDFe2I4VhXgTVgTTWeKZZJY1jiVn9vqvDNluy1ssStm-5dQtgQfw5jdcakE0ylNhYG_qmwjo1ihIG6CP-HA.jpg",
+        "asset": "assets/games/fruits/kiwi-dino.webp",
+        "caption": "Кивилион"
+      }
+    ]
+  },
+  "scrapyard": {
+    "title": "Свалка",
+    "source_folder": "Свалка",
+    "kicker": "НЕОБЫЧНЫЕ ГЕРОИ. СВОИ ПРАВИЛА.",
+    "description": "Персонажи с инструментами, механизмами и собственными способностями. Знакомство с игрой «Свалка» через её карточки.",
+    "images": [
+      {
+        "source": "7iyALGefeGG79UrkJz3jdNRXaHCbnEqXQ7P--2gyMwW1LlmdZ434CdBuy3BDMLusvoRVU4y5.jpg",
+        "asset": "assets/games/scrapyard/mechanicus.webp",
+        "caption": "Механикус — карточка персонажа"
+      },
+      {
+        "source": "1Ihvod537lJiZkmGru0Bf5rZgjKaNB2nlXP61CyOQfoXoLGx2j-CIyWvC3OFJGEY1eSpCx62UxHrHQ.jpg",
+        "asset": "assets/games/scrapyard/aviatrix.webp",
+        "caption": "Авиатрикс — карточка персонажа"
+      },
+      {
+        "source": "R29vpUE52ZUdnP9z_wTji2Alhbht4v9U84Fp7HSmo2g_N3CgE_zcDqZWLFu09MTeHOWFDkMkGJvwFg.jpg",
+        "asset": "assets/games/scrapyard/aristocrat.webp",
+        "caption": "Аристократка — карточка персонажа"
+      }
+    ]
+  }
+}

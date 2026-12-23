@@ -1,1 +1,26 @@
-{"name":"gamer-studio","version":"2.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","check":"node --check app.js && node scripts/build.mjs","dev":"node scripts/serve.mjs"}}
+{
+  "name": "gamer-studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check fruktozavriki/app.js && node --check fruktozavriki/core.js && node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "deploy": "npm run check && node scripts/deploy.mjs",
+    "deploy:preview": "npm run check && node scripts/deploy.mjs --dry-run",
+    "test:deploy": "node --test scripts/deploy.test.mjs",
+    "test:mini": "node --test scripts/mini.test.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1189.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -47,7 +47,7 @@ if ('IntersectionObserver' in window) {
         if (stop.dataset.stop === entry.target.id) stop.setAttribute('aria-current', 'location');
         else stop.removeAttribute('aria-current');
       });
-      $('#pass-label').textContent = `Главы открыты · ${visited.size}/4`;
+      $('#pass-label').textContent = `Главы открыты · ${visited.size}/${stops.length}`;
     });
   }, { rootMargin: '-15% 0px -30% 0px', threshold: 0 });
   stops.forEach(stop => routeObserver.observe(document.getElementById(stop.dataset.stop)));
@@ -94,12 +94,7 @@ $('#purpose-choose').addEventListener('click', () => {
   input.checked = true; updateBrief();
 });
 
-const galleries = {
-  ural: { title: 'Урал', kicker: 'СКАЗЫ, ГОРЫ И ТАЙНЫ', description: 'Визуальный мир Урала: путешественники, сказочные места и игровое поле. Здесь история становится пространством для собственных решений.', images: [['ural', 'Образ игрового мира «Урал»'], ['map', 'Поле «Урал. Путешественники»'], ['mountains', 'Персонаж и горные пейзажи'], ['mistress', 'Героиня уральского мира']] },
-  masters: { title: 'Горные мастера', kicker: 'МИР МАСТЕРОВ И САМОЦВЕТОВ', description: 'Мастерство, камень и магия уральских сказов. Обложка, персонажи и иллюстрации из материалов игры.', images: [['mountain-masters', 'Оформление игры «Горные мастера»'], ['craftsman', 'Мастер за работой'], ['workbench', 'Мастерская и работа с самоцветами'], ['fire', 'Огонь и горные тайны']] },
-  places: { title: 'Бажовские места', kicker: 'ПУТЕШЕСТВИЕ ПО УРАЛЬСКИМ СКАЗАМ', description: 'Леса, скалы и тропы, на которых встречаются знакомые мотивы сказов. Иллюстрации задают настроение игрового путешествия.', images: [['bazhov-places', 'Оформление игры «Бажовские места»'], ['forest', 'Лесная тропа'], ['journey', 'Дорога над рекой'], ['mountains', 'Горы и путешественник']] },
-  kingdom: { title: 'Квадратное королевство', kicker: 'КИДАЙ, РИСУЙ И ПРИДУМЫВАЙ', description: 'Семейная тетрадь-игра с кубиками и стираемыми фломастерами. Яркие герои и простые правила для совместной партии.', images: [['kingdom', 'Квадратное королевство'], ['kingdom-card', 'Игровой персонаж и его способности']] }
-};
+const galleries = window.GAMER_GAMES;
 const gallery = $('#gallery');
 $$('[data-gallery]').forEach(button => button.addEventListener('click', () => {
   const data = galleries[button.dataset.gallery];
@@ -108,7 +103,7 @@ $$('[data-gallery]').forEach(button => button.addEventListener('click', () => {
   $('#gallery-description').textContent = data.description;
   $('#gallery-images').replaceChildren(...data.images.map(([name, caption]) => {
     const figure = document.createElement('figure'); const img = document.createElement('img'); const label = document.createElement('figcaption');
-    img.src = `assets/${name}.webp`; img.alt = caption; img.loading = 'lazy'; label.textContent = caption; figure.append(img, label); return figure;
+    img.src = name; img.alt = caption; img.loading = 'lazy'; label.textContent = caption; figure.append(img, label); return figure;
   }));
   gallery.showModal(); document.body.classList.add('modal-open'); gallery.scrollTop = 0;
 }));

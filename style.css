@@ -2,3 +2,172 @@
 
 /* Keep interactive labels readable at every breakpoint. */
 .header-cta{font-size:14px}.choices span{font-size:14px}.brief-card .button{font-size:15px}
+
+/* The two additional game worlds use their own artwork and palettes. */
+.world-card.world-fruits,.world-card.world-scrapyard{min-height:630px;color:#243626}
+.world-fruits{background:#e2edb9}
+.world-scrapyard{background:#dce7df}
+.world-fruits .world-info p,.world-scrapyard .world-info p{color:#58664e}
+.world-fruits .world-open,.world-scrapyard .world-open{border-color:#24362640}
+.fruits-art,.scrapyard-art{position:absolute;inset:30px 25px 240px;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.fruits-cover{position:absolute;top:2%;left:5%;width:90%;height:62%;object-fit:contain;filter:drop-shadow(0 10px 12px #24362615);transition:transform .7s}
+.fruit-character{position:absolute;width:24%;height:65%;object-fit:contain;top:41%;box-shadow:0 12px 20px #24362625;border-radius:4px;transition:transform .7s}
+.fruit-apple{left:23%;transform:rotate(-12deg)}
+.fruit-kiwi{right:23%;transform:rotate(12deg)}
+.world-fruits:hover .fruits-cover{transform:translateY(-5px)}
+.world-fruits:hover .fruit-apple{transform:translate(-8px,-5px) rotate(-17deg)}
+.world-fruits:hover .fruit-kiwi{transform:translate(8px,-5px) rotate(17deg)}
+.scrap-card{position:absolute;width:37%;height:92%;object-fit:contain;filter:drop-shadow(0 14px 12px #24362625);transition:transform .7s}
+.scrap-left{left:7%;top:9%;transform:rotate(-17deg)}
+.scrap-right{right:7%;top:9%;transform:rotate(17deg)}
+.scrap-center{left:31.5%;top:0;transform:rotate(-2deg)}
+.world-scrapyard:hover .scrap-left{transform:translateX(-7px) rotate(-22deg)}
+.world-scrapyard:hover .scrap-right{transform:translateX(7px) rotate(22deg)}
+.world-scrapyard:hover .scrap-center{transform:translateY(-10px) rotate(0)}
+@media(max-width:1100px){.world-card.world-fruits,.world-card.world-scrapyard{min-height:590px}.fruits-art,.scrapyard-art{inset:20px 10px 240px}.world-fruits .world-info h3{font-size:35px}}
+@media(max-width:760px){.world-card.world-fruits,.world-card.world-scrapyard{min-height:570px}.fruits-art,.scrapyard-art{inset:25px 15px 225px}.world-fruits .world-info h3{font-size:36px}}
+@media(max-width:360px){.world-fruits .world-info h3{font-size:30px}.world-fruits .world-info p,.world-scrapyard .world-info p{font-size:14px}}
+
+/* Foreground artwork and copy occupy separate layout tracks, even when text wraps. */
+.world-kingdom {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-rows:1fr auto;
+  gap:0 32px;
+  min-height:0;
+  padding:40px 35px 30px;
+  align-items:center;
+  align-content:stretch;
+}
+.world-kingdom .kingdom-art {
+  grid-column:1;
+  grid-row:1 / 3;
+  width:100%;
+  min-width:0;
+  padding:20px;
+}
+.world-kingdom .world-info,
+.world-kingdom .world-open {
+  position:relative;
+  inset:auto;
+  grid-column:2;
+  min-width:0;
+}
+.world-kingdom .world-info {grid-row:1;align-self:end}
+.world-kingdom .world-open {grid-row:2;margin-top:24px}
+.world-card.world-fruits,
+.world-card.world-scrapyard {
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  min-height:0;
+  padding:25px 30px;
+  align-content:stretch;
+}
+.world-fruits .fruits-art,
+.world-scrapyard .scrapyard-art {
+  position:relative;
+  inset:auto;
+  height:clamp(270px,28vw,370px);
+  min-width:0;
+  margin-bottom:30px;
+}
+.world-fruits .world-info,
+.world-scrapyard .world-info,
+.world-fruits .world-open,
+.world-scrapyard .world-open {position:relative;inset:auto;min-width:0}
+.world-fruits .world-info,
+.world-scrapyard .world-info {align-self:end}
+.world-fruits .world-open,
+.world-scrapyard .world-open {margin-top:24px}
+.fruits-cover {top:0;height:60%}
+.fruit-character {top:38%;height:56%}
+.scrap-card {height:74%}
+.scrap-left,.scrap-right {top:12%}
+.scrap-center {top:4%;height:82%}
+.world-info h3 {overflow-wrap:break-word}
+.gallery-header>div {min-width:0}
+.gallery-header h2 {overflow-wrap:anywhere}
+.gallery-close {flex-shrink:0;white-space:nowrap;min-height:44px}
+.scene-top>span,.scene-bottom>span {min-width:0}
+.scene-top>span:last-child,.scene-bottom>span:last-child {text-align:right}
+.diamond,.tiny-diamond {flex-shrink:0}
+.pass-final {font-variant-emoji:text}
+@media(min-width:1201px) {
+  .hero {min-height:max(850px,100svh)}
+  .hero-content {max-width:65%}
+  .hero-art {width:min(35vw,470px);right:4%}
+}
+@media(max-width:1200px) {
+  .hero {display:flex;flex-direction:column;min-height:0;padding-bottom:30px}
+  .hero-content {width:100%;max-width:850px}
+  .hero-art {position:relative;inset:auto;left:auto;right:auto;top:auto;bottom:auto;width:340px;height:340px;max-width:100%;flex-shrink:0;margin:45px 0 35px auto;transform:none!important}
+  .hero-bottom {position:relative;inset:auto;margin-top:20px;gap:20px;flex-wrap:wrap}
+  .hero-bottom>span {max-width:100%}
+}
+@media(max-width:760px) {
+  html {-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:90px}
+  .hero-art {width:340px;height:310px;margin:45px auto 25px;transform:none!important}
+  .hero h1 {font-size:clamp(54px,12vw,90px);letter-spacing:-.055em}
+  .hero-bottom {font-size:8px;gap:12px}
+  .world-kingdom {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:0;padding:30px 25px 25px;min-height:0}
+  .world-kingdom .kingdom-art {grid-column:1;grid-row:1;padding:12px 8px;margin:10px 0 30px}
+  .world-kingdom .world-info {grid-column:1;grid-row:2}
+  .world-kingdom .world-open {grid-column:1;grid-row:3}
+  .world-kingdom .world-info h3 {font-size:clamp(30px,8.5vw,39px)}
+  .world-card.world-fruits,.world-card.world-scrapyard {min-height:0;padding:25px}
+  .world-fruits .fruits-art,.world-scrapyard .scrapyard-art {height:clamp(250px,68vw,370px);margin-bottom:25px}
+  .world-fruits .world-info h3 {font-size:clamp(28px,8vw,36px)}
+  .gallery-header {display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .gallery-close {grid-row:1;justify-self:end;padding:0 0 8px;font-size:14px}
+  .gallery-header>div {grid-row:2}
+  .gallery-header h2 {font-size:clamp(28px,8.2vw,34px);line-height:1.1}
+  .gallery-header .eyebrow {margin-bottom:14px}
+  .brief input,.brief textarea {font-size:16px}
+  .journey-pass {bottom:max(12px,env(safe-area-inset-bottom));gap:8px;padding:6px 8px}
+  .pass-label {display:none}
+  .pass-stops a {padding:10px}
+  body:has(#brief-form :focus) .journey-pass {opacity:0;pointer-events:none}
+  .footer-bottom {padding-bottom:max(35px,env(safe-area-inset-bottom))}
+}
+@media(max-width:360px) {
+  .hero-art {width:280px;height:295px}
+  .hero-card {width:130px;height:181px}
+  .card-one {left:15px}
+  .card-two {right:15px}
+  .art-stamp {width:85px;height:85px;font-size:8px;right:10px}
+  .purpose-tabs {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .purpose-tabs button {min-width:0;font-size:14px}
+  .person-caption h3 {font-size:27px}
+  .scene-top,.scene-bottom {gap:8px;letter-spacing:0}
+  .scene-top>span:last-child {max-width:55%}
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-art {transform:none!important}
+}
+
+/* Keep decorative elements clear of small-screen headings. */
+.hero h1,.hero-description {width:fit-content;max-width:100%}
+@media(max-width:760px) {
+  .footer-top {align-items:center;gap:20px}
+  .footer-top .eyebrow {margin:0;max-width:calc(100% - 84px)}
+  .footer-symbol {position:static;flex-shrink:0;font-size:64px;line-height:1}
+  .footer h2 {font-size:clamp(62px,19vw,87px)}
+  .person .person-sticker {max-width:calc(100% - 16px);left:8px;bottom:12px;white-space:normal;font-size:10px;line-height:1.3;letter-spacing:0;padding:6px;transform:none}
+}
+.footer h2 {width:fit-content;max-width:100%}
+/* A pinned scene would leave too little reading space in phone landscape. */
+@media(max-width:900px) and (max-height:500px) {
+  .story-visual {position:relative;top:auto}
+  .chapter {opacity:1;min-height:0;padding-top:35px;padding-bottom:35px}
+}
+
+/* Local mini-game entry point. */
+.mini-teaser{background:#dcebb7;color:#183d2e;display:grid;grid-template-columns:1.15fr 1fr;gap:50px;align-items:center;overflow:hidden}
+.mini-teaser h2{font-size:clamp(42px,5vw,72px)}
+.mini-teaser-copy>p:not(.eyebrow){font-size:18px;color:#58724b;line-height:1.6}
+.mini-teaser-button{background:#183d2e;color:#f4f8e8;margin-top:15px}
+.mini-teaser-art{position:relative;height:350px;min-width:0}
+.mini-teaser-art img{position:absolute;width:58%;height:290px;object-fit:cover;border:8px solid #f8fbed;border-radius:22px;box-shadow:0 16px 35px #183d2e2b}
+.mini-teaser-art img:first-child{left:0;top:0;transform:rotate(-12deg)}
+.mini-teaser-art img:last-child{right:0;bottom:0;transform:rotate(12deg)}
+@media(max-width:760px){.mini-teaser{grid-template-columns:minmax(0,1fr);gap:30px}.mini-teaser h2{font-size:44px}.mini-teaser-copy>p:not(.eyebrow){font-size:16px}.mini-teaser-art{height:280px;width:100%;max-width:420px;margin:auto}.mini-teaser-art img{height:230px;border-width:6px}}

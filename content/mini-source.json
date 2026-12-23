@@ -1,0 +1,2884 @@
+{
+  "source_workbook": "Fruktozavriki_names_matrix.xlsx",
+  "public_url": "https://game-r.website.yandexcloud.net/fruktozavriki/",
+  "fruits": [
+    {
+      "day": 1,
+      "name": "Персик",
+      "source": "Фрукты/01-persik.png",
+      "image": "assets/mini/fruits/01.webp"
+    },
+    {
+      "day": 2,
+      "name": "Арбуз",
+      "source": "Фрукты/02-arbuz.png",
+      "image": "assets/mini/fruits/02.webp"
+    },
+    {
+      "day": 3,
+      "name": "Яблоко",
+      "source": "Фрукты/03-yabloko.png",
+      "image": "assets/mini/fruits/03.webp"
+    },
+    {
+      "day": 4,
+      "name": "Груша",
+      "source": "Фрукты/04-grusha.png",
+      "image": "assets/mini/fruits/04.webp"
+    },
+    {
+      "day": 5,
+      "name": "Ананас",
+      "source": "Фрукты/05-ananas.png",
+      "image": "assets/mini/fruits/05.webp"
+    },
+    {
+      "day": 6,
+      "name": "Абрикос",
+      "source": "Фрукты/06-abrikos.png",
+      "image": "assets/mini/fruits/06.webp"
+    },
+    {
+      "day": 7,
+      "name": "Виноград",
+      "source": "Фрукты/07-vinograd.png",
+      "image": "assets/mini/fruits/07.webp"
+    },
+    {
+      "day": 8,
+      "name": "Апельсин",
+      "source": "Фрукты/08-apelsin.png",
+      "image": "assets/mini/fruits/08.webp"
+    },
+    {
+      "day": 9,
+      "name": "Лимон",
+      "source": "Фрукты/09-limon.png",
+      "image": "assets/mini/fruits/09.webp"
+    },
+    {
+      "day": 10,
+      "name": "Лайм",
+      "source": "Фрукты/10-laim.png",
+      "image": "assets/mini/fruits/10.webp"
+    },
+    {
+      "day": 11,
+      "name": "Банан",
+      "source": "Фрукты/11-banan.png",
+      "image": "assets/mini/fruits/11.webp"
+    },
+    {
+      "day": 12,
+      "name": "Киви",
+      "source": "Фрукты/12-kivi.png",
+      "image": "assets/mini/fruits/12.webp"
+    },
+    {
+      "day": 13,
+      "name": "Кокос",
+      "source": "Фрукты/13-kokos.png",
+      "image": "assets/mini/fruits/13.webp"
+    },
+    {
+      "day": 14,
+      "name": "Гранат",
+      "source": "Фрукты/14-granat.png",
+      "image": "assets/mini/fruits/14.webp"
+    },
+    {
+      "day": 15,
+      "name": "Хурма",
+      "source": "Фрукты/15-hurma.png",
+      "image": "assets/mini/fruits/15.webp"
+    },
+    {
+      "day": 16,
+      "name": "Финик",
+      "source": "Фрукты/16-finik.png",
+      "image": "assets/mini/fruits/16.webp"
+    },
+    {
+      "day": 17,
+      "name": "Дыня",
+      "source": "Фрукты/17-dynya.png",
+      "image": "assets/mini/fruits/17.webp"
+    },
+    {
+      "day": 18,
+      "name": "Личи",
+      "source": "Фрукты/18-lichi.png",
+      "image": "assets/mini/fruits/18.webp"
+    },
+    {
+      "day": 19,
+      "name": "Физалис",
+      "source": "Фрукты/19-fizalis.png",
+      "image": "assets/mini/fruits/19.webp"
+    },
+    {
+      "day": 20,
+      "name": "Рамбутан",
+      "source": "Фрукты/20-rambutan.png",
+      "image": "assets/mini/fruits/20.webp"
+    },
+    {
+      "day": 21,
+      "name": "Питахайя",
+      "source": "Фрукты/21-pitahaya.png",
+      "image": "assets/mini/fruits/21.webp"
+    },
+    {
+      "day": 22,
+      "name": "Вишня",
+      "source": "Фрукты/22-vishnya.png",
+      "image": "assets/mini/fruits/22.webp"
+    },
+    {
+      "day": 23,
+      "name": "Малина",
+      "source": "Фрукты/23-malina.png",
+      "image": "assets/mini/fruits/23.webp"
+    },
+    {
+      "day": 24,
+      "name": "Клубника",
+      "source": "Фрукты/24-klubnika.png",
+      "image": "assets/mini/fruits/24.webp"
+    },
+    {
+      "day": 25,
+      "name": "Смородина",
+      "source": "Фрукты/25-smorodina.png",
+      "image": "assets/mini/fruits/25.webp"
+    },
+    {
+      "day": 26,
+      "name": "Крыжовник",
+      "source": "Фрукты/26-kryzhovnik.png",
+      "image": "assets/mini/fruits/26.webp"
+    },
+    {
+      "day": 27,
+      "name": "Слива",
+      "source": "Фрукты/27-sliva.png",
+      "image": "assets/mini/fruits/27.webp"
+    },
+    {
+      "day": 28,
+      "name": "Черника",
+      "source": "Фрукты/28-chernika.png",
+      "image": "assets/mini/fruits/28.webp"
+    },
+    {
+      "day": 29,
+      "name": "Облепиха",
+      "source": "Фрукты/29-oblepiha.png",
+      "image": "assets/mini/fruits/29.webp"
+    },
+    {
+      "day": 30,
+      "name": "Манго",
+      "source": "Фрукты/30-mango.png",
+      "image": "assets/mini/fruits/30.webp"
+    },
+    {
+      "day": 31,
+      "name": "Мандарин",
+      "source": "Фрукты/31-mandarin.png",
+      "image": "assets/mini/fruits/31.webp"
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "name": "Январь",
+      "animal": "Археоптерикс",
+      "source": "Животные/Археоптерикс .png",
+      "image": "assets/mini/animals/01.webp"
+    },
+    {
+      "month": 2,
+      "name": "Февраль",
+      "animal": "Эвоплоцефал",
+      "source": "Животные/Эвоплоцефал.png",
+      "image": "assets/mini/animals/02.webp"
+    },
+    {
+      "month": 3,
+      "name": "Март",
+      "animal": "Велоцираптор",
+      "source": "Животные/Велоцираптор.png",
+      "image": "assets/mini/animals/03.webp"
+    },
+    {
+      "month": 4,
+      "name": "Апрель",
+      "animal": "Диметродон",
+      "source": "Животные/Диметродон.png",
+      "image": "assets/mini/animals/04.webp"
+    },
+    {
+      "month": 5,
+      "name": "Май",
+      "animal": "Крокодил",
+      "source": "Животные/Крокодил.png",
+      "image": "assets/mini/animals/05.webp"
+    },
+    {
+      "month": 6,
+      "name": "Июнь",
+      "animal": "Черепаха",
+      "source": "Животные/Черепаха.png",
+      "image": "assets/mini/animals/06.webp"
+    },
+    {
+      "month": 7,
+      "name": "Июль",
+      "animal": "Тираннозавр",
+      "source": "Животные/Тираннозавр.png",
+      "image": "assets/mini/animals/07.webp"
+    },
+    {
+      "month": 8,
+      "name": "Август",
+      "animal": "Зауролоф",
+      "source": "Животные/Зауролоф.png",
+      "image": "assets/mini/animals/08.webp"
+    },
+    {
+      "month": 9,
+      "name": "Сентябрь",
+      "animal": "Анаконда",
+      "source": "Животные/Анаконда.png",
+      "image": "assets/mini/animals/09.webp"
+    },
+    {
+      "month": 10,
+      "name": "Октябрь",
+      "animal": "Трицератопс",
+      "source": "Животные/Трицератопс.png",
+      "image": "assets/mini/animals/10.webp"
+    },
+    {
+      "month": 11,
+      "name": "Ноябрь",
+      "animal": "Диплодок",
+      "source": "Животные/Диплодок.png",
+      "image": "assets/mini/animals/11.webp"
+    },
+    {
+      "month": 12,
+      "name": "Декабрь",
+      "animal": "Птеродактиль",
+      "source": "Животные/Птеродактиль.png",
+      "image": "assets/mini/animals/12.webp"
+    }
+  ],
+  "hybrids": [
+    {
+      "day": 1,
+      "month": 1,
+      "name": "Персикоптерикс",
+      "source": "Гибриды/Археоптерикс /01-persik.png",
+      "image": "assets/mini/hybrids/01/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 1,
+      "name": "Арбузоптерикс",
+      "source": "Гибриды/Археоптерикс /02-arbuz.png",
+      "image": "assets/mini/hybrids/01/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 1,
+      "name": "Яблоптерикс",
+      "source": "Гибриды/Археоптерикс /03-yabloko.png",
+      "image": "assets/mini/hybrids/01/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 1,
+      "name": "Грушоптерикс",
+      "source": "Гибриды/Археоптерикс /04-grusha.png",
+      "image": "assets/mini/hybrids/01/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 1,
+      "name": "Ананаптерикс",
+      "source": "Гибриды/Археоптерикс /05-ananas.png",
+      "image": "assets/mini/hybrids/01/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 1,
+      "name": "Абрикоптерикс",
+      "source": "Гибриды/Археоптерикс /06-abrikos.png",
+      "image": "assets/mini/hybrids/01/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 1,
+      "name": "Виноградоптерикс",
+      "source": "Гибриды/Археоптерикс /07-vinograd.png",
+      "image": "assets/mini/hybrids/01/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 1,
+      "name": "Апельсиноптерикс",
+      "source": "Гибриды/Археоптерикс /08-apelsin.png",
+      "image": "assets/mini/hybrids/01/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 1,
+      "name": "Лимоноптерикс",
+      "source": "Гибриды/Археоптерикс /09-limon.png",
+      "image": "assets/mini/hybrids/01/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 1,
+      "name": "Лаймоптерикс",
+      "source": "Гибриды/Археоптерикс /10-laim.png",
+      "image": "assets/mini/hybrids/01/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 1,
+      "name": "Бананаптерикс",
+      "source": "Гибриды/Археоптерикс /11-banan.png",
+      "image": "assets/mini/hybrids/01/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 1,
+      "name": "Кивиптерикс",
+      "source": "Гибриды/Археоптерикс /12-kivi.png",
+      "image": "assets/mini/hybrids/01/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 1,
+      "name": "Кокоптерикс",
+      "source": "Гибриды/Археоптерикс /13-kokos.png",
+      "image": "assets/mini/hybrids/01/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 1,
+      "name": "Гранатоптерикс",
+      "source": "Гибриды/Археоптерикс /14-granat.png",
+      "image": "assets/mini/hybrids/01/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 1,
+      "name": "Хурмоптерикс",
+      "source": "Гибриды/Археоптерикс /15-hurma.png",
+      "image": "assets/mini/hybrids/01/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 1,
+      "name": "Финикоптерикс",
+      "source": "Гибриды/Археоптерикс /16-finik.png",
+      "image": "assets/mini/hybrids/01/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 1,
+      "name": "Дынептерикс",
+      "source": "Гибриды/Археоптерикс /17-dynya.png",
+      "image": "assets/mini/hybrids/01/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 1,
+      "name": "Личиптерикс",
+      "source": "Гибриды/Археоптерикс /18-lichi.png",
+      "image": "assets/mini/hybrids/01/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 1,
+      "name": "Физалисоптерикс",
+      "source": "Гибриды/Археоптерикс /19-fizalis.png",
+      "image": "assets/mini/hybrids/01/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 1,
+      "name": "Рамбуптерикс",
+      "source": "Гибриды/Археоптерикс /20-rambutan.png",
+      "image": "assets/mini/hybrids/01/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 1,
+      "name": "Питахайптерикс",
+      "source": "Гибриды/Археоптерикс /21-pitahaya.png",
+      "image": "assets/mini/hybrids/01/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 1,
+      "name": "Вишнептерикс",
+      "source": "Гибриды/Археоптерикс /22-vishnya.png",
+      "image": "assets/mini/hybrids/01/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 1,
+      "name": "Малиноптерикс",
+      "source": "Гибриды/Археоптерикс /23-malina.png",
+      "image": "assets/mini/hybrids/01/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 1,
+      "name": "Клубникоптерикс",
+      "source": "Гибриды/Археоптерикс /24-klubnika.png",
+      "image": "assets/mini/hybrids/01/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 1,
+      "name": "Смородиноптерикс",
+      "source": "Гибриды/Археоптерикс /25-smorodina.png",
+      "image": "assets/mini/hybrids/01/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 1,
+      "name": "Крыжовникоптерикс",
+      "source": "Гибриды/Археоптерикс /26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/01/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 1,
+      "name": "Сливоптерикс",
+      "source": "Гибриды/Археоптерикс /27-sliva.png",
+      "image": "assets/mini/hybrids/01/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 1,
+      "name": "Черникоптерикс",
+      "source": "Гибриды/Археоптерикс /28-chernika.png",
+      "image": "assets/mini/hybrids/01/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 1,
+      "name": "Облепихоптерикс",
+      "source": "Гибриды/Археоптерикс /29-oblepiha.png",
+      "image": "assets/mini/hybrids/01/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 1,
+      "name": "Мангоптерикс",
+      "source": "Гибриды/Археоптерикс /30-mango.png",
+      "image": "assets/mini/hybrids/01/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 1,
+      "name": "Мандариноптерикс",
+      "source": "Гибриды/Археоптерикс /31-mandarin.png",
+      "image": "assets/mini/hybrids/01/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 2,
+      "name": "Персикоцефал",
+      "source": "Гибриды/Эвоплоцефал/01-persik.png",
+      "image": "assets/mini/hybrids/02/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 2,
+      "name": "Арбузоцефал",
+      "source": "Гибриды/Эвоплоцефал/02-arbuz.png",
+      "image": "assets/mini/hybrids/02/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 2,
+      "name": "Яблоцефал",
+      "source": "Гибриды/Эвоплоцефал/03-yabloko.png",
+      "image": "assets/mini/hybrids/02/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 2,
+      "name": "Грушоцефал",
+      "source": "Гибриды/Эвоплоцефал/04-grusha.png",
+      "image": "assets/mini/hybrids/02/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 2,
+      "name": "Ананацефал",
+      "source": "Гибриды/Эвоплоцефал/05-ananas.png",
+      "image": "assets/mini/hybrids/02/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 2,
+      "name": "Абрикоцефал",
+      "source": "Гибриды/Эвоплоцефал/06-abrikos.png",
+      "image": "assets/mini/hybrids/02/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 2,
+      "name": "Виноградоцефал",
+      "source": "Гибриды/Эвоплоцефал/07-vinograd.png",
+      "image": "assets/mini/hybrids/02/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 2,
+      "name": "Апельсиноцефал",
+      "source": "Гибриды/Эвоплоцефал/08-apelsin.png",
+      "image": "assets/mini/hybrids/02/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 2,
+      "name": "Лимоноцефал",
+      "source": "Гибриды/Эвоплоцефал/09-limon.png",
+      "image": "assets/mini/hybrids/02/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 2,
+      "name": "Лаймоцефал",
+      "source": "Гибриды/Эвоплоцефал/10-laim.png",
+      "image": "assets/mini/hybrids/02/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 2,
+      "name": "Бананацефал",
+      "source": "Гибриды/Эвоплоцефал/11-banan.png",
+      "image": "assets/mini/hybrids/02/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 2,
+      "name": "Кивицефал",
+      "source": "Гибриды/Эвоплоцефал/12-kivi.png",
+      "image": "assets/mini/hybrids/02/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 2,
+      "name": "Кокоцефал",
+      "source": "Гибриды/Эвоплоцефал/13-kokos.png",
+      "image": "assets/mini/hybrids/02/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 2,
+      "name": "Гранатоцефал",
+      "source": "Гибриды/Эвоплоцефал/14-granat.png",
+      "image": "assets/mini/hybrids/02/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 2,
+      "name": "Хурмоцефал",
+      "source": "Гибриды/Эвоплоцефал/15-hurma.png",
+      "image": "assets/mini/hybrids/02/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 2,
+      "name": "Финикоцефал",
+      "source": "Гибриды/Эвоплоцефал/16-finik.png",
+      "image": "assets/mini/hybrids/02/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 2,
+      "name": "Дынецефал",
+      "source": "Гибриды/Эвоплоцефал/17-dynya.png",
+      "image": "assets/mini/hybrids/02/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 2,
+      "name": "Личицефал",
+      "source": "Гибриды/Эвоплоцефал/18-lichi.png",
+      "image": "assets/mini/hybrids/02/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 2,
+      "name": "Физалисоцефал",
+      "source": "Гибриды/Эвоплоцефал/19-fizalis.png",
+      "image": "assets/mini/hybrids/02/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 2,
+      "name": "Рамбуцефал",
+      "source": "Гибриды/Эвоплоцефал/20-rambutan.png",
+      "image": "assets/mini/hybrids/02/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 2,
+      "name": "Питахайцефал",
+      "source": "Гибриды/Эвоплоцефал/21-pitahaya.png",
+      "image": "assets/mini/hybrids/02/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 2,
+      "name": "Вишнецефал",
+      "source": "Гибриды/Эвоплоцефал/22-vishnya.png",
+      "image": "assets/mini/hybrids/02/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 2,
+      "name": "Малиноцефал",
+      "source": "Гибриды/Эвоплоцефал/23-malina.png",
+      "image": "assets/mini/hybrids/02/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 2,
+      "name": "Клубникоцефал",
+      "source": "Гибриды/Эвоплоцефал/24-klubnika.png",
+      "image": "assets/mini/hybrids/02/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 2,
+      "name": "Смородиноцефал",
+      "source": "Гибриды/Эвоплоцефал/25-smorodina.png",
+      "image": "assets/mini/hybrids/02/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 2,
+      "name": "Крыжовникоцефал",
+      "source": "Гибриды/Эвоплоцефал/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/02/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 2,
+      "name": "Сливоцефал",
+      "source": "Гибриды/Эвоплоцефал/27-sliva.png",
+      "image": "assets/mini/hybrids/02/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 2,
+      "name": "Черникоцефал",
+      "source": "Гибриды/Эвоплоцефал/28-chernika.png",
+      "image": "assets/mini/hybrids/02/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 2,
+      "name": "Облепихоцефал",
+      "source": "Гибриды/Эвоплоцефал/29-oblepiha.png",
+      "image": "assets/mini/hybrids/02/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 2,
+      "name": "Мангоцефал",
+      "source": "Гибриды/Эвоплоцефал/30-mango.png",
+      "image": "assets/mini/hybrids/02/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 2,
+      "name": "Мандариноцефал",
+      "source": "Гибриды/Эвоплоцефал/31-mandarin.png",
+      "image": "assets/mini/hybrids/02/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 3,
+      "name": "Персикораптор",
+      "source": "Гибриды/Велоцираптор/01-persik.png",
+      "image": "assets/mini/hybrids/03/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 3,
+      "name": "Арбузораптор",
+      "source": "Гибриды/Велоцираптор/02-arbuz.png",
+      "image": "assets/mini/hybrids/03/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 3,
+      "name": "Яблозаврик",
+      "source": "Гибриды/Велоцираптор/03-yablozavrik.png",
+      "image": "assets/mini/hybrids/03/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 3,
+      "name": "Грушораптор",
+      "source": "Гибриды/Велоцираптор/04-grusha.png",
+      "image": "assets/mini/hybrids/03/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 3,
+      "name": "Ананараптор",
+      "source": "Гибриды/Велоцираптор/05-ananas.png",
+      "image": "assets/mini/hybrids/03/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 3,
+      "name": "Абрикораптор",
+      "source": "Гибриды/Велоцираптор/06-abrikos.png",
+      "image": "assets/mini/hybrids/03/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 3,
+      "name": "Виноградораптор",
+      "source": "Гибриды/Велоцираптор/07-vinograd.png",
+      "image": "assets/mini/hybrids/03/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 3,
+      "name": "Апельсинораптор",
+      "source": "Гибриды/Велоцираптор/08-apelsin.png",
+      "image": "assets/mini/hybrids/03/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 3,
+      "name": "Лимонораптор",
+      "source": "Гибриды/Велоцираптор/09-limon.png",
+      "image": "assets/mini/hybrids/03/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 3,
+      "name": "Лаймораптор",
+      "source": "Гибриды/Велоцираптор/10-laim.png",
+      "image": "assets/mini/hybrids/03/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 3,
+      "name": "Бананораптор",
+      "source": "Гибриды/Велоцираптор/11-banan.png",
+      "image": "assets/mini/hybrids/03/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 3,
+      "name": "Кивираптор",
+      "source": "Гибриды/Велоцираптор/12-kivi.png",
+      "image": "assets/mini/hybrids/03/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 3,
+      "name": "Кокораптор",
+      "source": "Гибриды/Велоцираптор/13-kokos.png",
+      "image": "assets/mini/hybrids/03/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 3,
+      "name": "Гранатораптор",
+      "source": "Гибриды/Велоцираптор/14-granat.png",
+      "image": "assets/mini/hybrids/03/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 3,
+      "name": "Хурмораптор",
+      "source": "Гибриды/Велоцираптор/15-hurma.png",
+      "image": "assets/mini/hybrids/03/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 3,
+      "name": "Финикораптор",
+      "source": "Гибриды/Велоцираптор/16-finik.png",
+      "image": "assets/mini/hybrids/03/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 3,
+      "name": "Дынераптор",
+      "source": "Гибриды/Велоцираптор/17-dynya.png",
+      "image": "assets/mini/hybrids/03/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 3,
+      "name": "Личираптор",
+      "source": "Гибриды/Велоцираптор/18-lichi.png",
+      "image": "assets/mini/hybrids/03/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 3,
+      "name": "Физалисораптор",
+      "source": "Гибриды/Велоцираптор/19-fizalis.png",
+      "image": "assets/mini/hybrids/03/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 3,
+      "name": "Рамбураптор",
+      "source": "Гибриды/Велоцираптор/20-rambutan.png",
+      "image": "assets/mini/hybrids/03/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 3,
+      "name": "Питахайраптор",
+      "source": "Гибриды/Велоцираптор/21-pitahaya.png",
+      "image": "assets/mini/hybrids/03/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 3,
+      "name": "Вишнераптор",
+      "source": "Гибриды/Велоцираптор/22-vishnya.png",
+      "image": "assets/mini/hybrids/03/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 3,
+      "name": "Малинораптор",
+      "source": "Гибриды/Велоцираптор/23-malina.png",
+      "image": "assets/mini/hybrids/03/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 3,
+      "name": "Клубникораптор",
+      "source": "Гибриды/Велоцираптор/24-klubnika.png",
+      "image": "assets/mini/hybrids/03/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 3,
+      "name": "Смородинораптор",
+      "source": "Гибриды/Велоцираптор/25-smorodina.png",
+      "image": "assets/mini/hybrids/03/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 3,
+      "name": "Крыжовникораптор",
+      "source": "Гибриды/Велоцираптор/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/03/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 3,
+      "name": "Сливораптор",
+      "source": "Гибриды/Велоцираптор/27-sliva.png",
+      "image": "assets/mini/hybrids/03/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 3,
+      "name": "Черникораптор",
+      "source": "Гибриды/Велоцираптор/28-chernika.png",
+      "image": "assets/mini/hybrids/03/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 3,
+      "name": "Облепихораптор",
+      "source": "Гибриды/Велоцираптор/29-oblepiha.png",
+      "image": "assets/mini/hybrids/03/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 3,
+      "name": "Мангораптор",
+      "source": "Гибриды/Велоцираптор/30-mango.png",
+      "image": "assets/mini/hybrids/03/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 3,
+      "name": "Мандаринораптор",
+      "source": "Гибриды/Велоцираптор/31-mandarin.png",
+      "image": "assets/mini/hybrids/03/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 4,
+      "name": "Персикодон",
+      "source": "Гибриды/Диметродон/01-persik.png",
+      "image": "assets/mini/hybrids/04/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 4,
+      "name": "Арбузодон",
+      "source": "Гибриды/Диметродон/02-arbuz.png",
+      "image": "assets/mini/hybrids/04/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 4,
+      "name": "Яблодон",
+      "source": "Гибриды/Диметродон/03-yabloko.png",
+      "image": "assets/mini/hybrids/04/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 4,
+      "name": "Грушодон",
+      "source": "Гибриды/Диметродон/04-grusha.png",
+      "image": "assets/mini/hybrids/04/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 4,
+      "name": "Ананадон",
+      "source": "Гибриды/Диметродон/05-ananas.png",
+      "image": "assets/mini/hybrids/04/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 4,
+      "name": "Абрикодон",
+      "source": "Гибриды/Диметродон/06-abrikos.png",
+      "image": "assets/mini/hybrids/04/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 4,
+      "name": "Виноградодон",
+      "source": "Гибриды/Диметродон/07-vinograd.png",
+      "image": "assets/mini/hybrids/04/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 4,
+      "name": "Апельсинодон",
+      "source": "Гибриды/Диметродон/08-apelsin.png",
+      "image": "assets/mini/hybrids/04/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 4,
+      "name": "Лимонодон",
+      "source": "Гибриды/Диметродон/09-limon.png",
+      "image": "assets/mini/hybrids/04/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 4,
+      "name": "Лаймодон",
+      "source": "Гибриды/Диметродон/10-laim.png",
+      "image": "assets/mini/hybrids/04/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 4,
+      "name": "Бананадон",
+      "source": "Гибриды/Диметродон/11-banan.png",
+      "image": "assets/mini/hybrids/04/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 4,
+      "name": "Кивидон",
+      "source": "Гибриды/Диметродон/12-kivi.png",
+      "image": "assets/mini/hybrids/04/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 4,
+      "name": "Кокодон",
+      "source": "Гибриды/Диметродон/13-kokos.png",
+      "image": "assets/mini/hybrids/04/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 4,
+      "name": "Гранатодон",
+      "source": "Гибриды/Диметродон/14-granat.png",
+      "image": "assets/mini/hybrids/04/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 4,
+      "name": "Хурмодон",
+      "source": "Гибриды/Диметродон/15-hurma.png",
+      "image": "assets/mini/hybrids/04/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 4,
+      "name": "Финикодон",
+      "source": "Гибриды/Диметродон/16-finik.png",
+      "image": "assets/mini/hybrids/04/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 4,
+      "name": "Дынедон",
+      "source": "Гибриды/Диметродон/17-dynya.png",
+      "image": "assets/mini/hybrids/04/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 4,
+      "name": "Личидон",
+      "source": "Гибриды/Диметродон/18-lichi.png",
+      "image": "assets/mini/hybrids/04/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 4,
+      "name": "Физалисодон",
+      "source": "Гибриды/Диметродон/19-fizalis.png",
+      "image": "assets/mini/hybrids/04/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 4,
+      "name": "Рамбудон",
+      "source": "Гибриды/Диметродон/20-rambutan.png",
+      "image": "assets/mini/hybrids/04/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 4,
+      "name": "Питахайдон",
+      "source": "Гибриды/Диметродон/21-pitahaya.png",
+      "image": "assets/mini/hybrids/04/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 4,
+      "name": "Вишнедон",
+      "source": "Гибриды/Диметродон/22-vishnya.png",
+      "image": "assets/mini/hybrids/04/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 4,
+      "name": "Малинодон",
+      "source": "Гибриды/Диметродон/23-malina.png",
+      "image": "assets/mini/hybrids/04/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 4,
+      "name": "Клубникодон",
+      "source": "Гибриды/Диметродон/24-klubnika.png",
+      "image": "assets/mini/hybrids/04/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 4,
+      "name": "Смородинодон",
+      "source": "Гибриды/Диметродон/25-smorodina.png",
+      "image": "assets/mini/hybrids/04/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 4,
+      "name": "Крыжовникодон",
+      "source": "Гибриды/Диметродон/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/04/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 4,
+      "name": "Сливодон",
+      "source": "Гибриды/Диметродон/27-sliva.png",
+      "image": "assets/mini/hybrids/04/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 4,
+      "name": "Черникодон",
+      "source": "Гибриды/Диметродон/28-chernika.png",
+      "image": "assets/mini/hybrids/04/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 4,
+      "name": "Облепиходон",
+      "source": "Гибриды/Диметродон/29-oblepiha.png",
+      "image": "assets/mini/hybrids/04/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 4,
+      "name": "Мангодон",
+      "source": "Гибриды/Диметродон/30-mango.png",
+      "image": "assets/mini/hybrids/04/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 4,
+      "name": "Мандаринодон",
+      "source": "Гибриды/Диметродон/31-mandarin.png",
+      "image": "assets/mini/hybrids/04/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 5,
+      "name": "Персикодил",
+      "source": "Гибриды/Крокодил/01-persik.png",
+      "image": "assets/mini/hybrids/05/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 5,
+      "name": "Арбузодил",
+      "source": "Гибриды/Крокодил/02-arbuz.png",
+      "image": "assets/mini/hybrids/05/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 5,
+      "name": "Яблодил",
+      "source": "Гибриды/Крокодил/03-yabloko.png",
+      "image": "assets/mini/hybrids/05/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 5,
+      "name": "Грушодил",
+      "source": "Гибриды/Крокодил/04-grusha.png",
+      "image": "assets/mini/hybrids/05/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 5,
+      "name": "Ананадил",
+      "source": "Гибриды/Крокодил/05-ananas.png",
+      "image": "assets/mini/hybrids/05/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 5,
+      "name": "Абрикодил",
+      "source": "Гибриды/Крокодил/06-abrikos.png",
+      "image": "assets/mini/hybrids/05/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 5,
+      "name": "Виноградодил",
+      "source": "Гибриды/Крокодил/07-vinograd.png",
+      "image": "assets/mini/hybrids/05/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 5,
+      "name": "Апельсинодил",
+      "source": "Гибриды/Крокодил/08-apelsin.png",
+      "image": "assets/mini/hybrids/05/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 5,
+      "name": "Лимонодил",
+      "source": "Гибриды/Крокодил/09-limon.png",
+      "image": "assets/mini/hybrids/05/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 5,
+      "name": "Лаймодил",
+      "source": "Гибриды/Крокодил/10-laim.png",
+      "image": "assets/mini/hybrids/05/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 5,
+      "name": "Бананадил",
+      "source": "Гибриды/Крокодил/11-banan.png",
+      "image": "assets/mini/hybrids/05/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 5,
+      "name": "Кивидил",
+      "source": "Гибриды/Крокодил/12-kivi.png",
+      "image": "assets/mini/hybrids/05/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 5,
+      "name": "Кокодил",
+      "source": "Гибриды/Крокодил/13-kokos.png",
+      "image": "assets/mini/hybrids/05/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 5,
+      "name": "Гранатодил",
+      "source": "Гибриды/Крокодил/14-granat.png",
+      "image": "assets/mini/hybrids/05/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 5,
+      "name": "Хурмодил",
+      "source": "Гибриды/Крокодил/15-hurma.png",
+      "image": "assets/mini/hybrids/05/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 5,
+      "name": "Финикодил",
+      "source": "Гибриды/Крокодил/16-finik.png",
+      "image": "assets/mini/hybrids/05/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 5,
+      "name": "Дынедил",
+      "source": "Гибриды/Крокодил/17-dynya.png",
+      "image": "assets/mini/hybrids/05/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 5,
+      "name": "Личидил",
+      "source": "Гибриды/Крокодил/18-lichi.png",
+      "image": "assets/mini/hybrids/05/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 5,
+      "name": "Физалисодил",
+      "source": "Гибриды/Крокодил/19-fizalis.png",
+      "image": "assets/mini/hybrids/05/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 5,
+      "name": "Рамбудил",
+      "source": "Гибриды/Крокодил/20-rambutan.png",
+      "image": "assets/mini/hybrids/05/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 5,
+      "name": "Питахайдил",
+      "source": "Гибриды/Крокодил/21-pitahaya.png",
+      "image": "assets/mini/hybrids/05/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 5,
+      "name": "Вишнедил",
+      "source": "Гибриды/Крокодил/22-vishnya.png",
+      "image": "assets/mini/hybrids/05/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 5,
+      "name": "Малинодил",
+      "source": "Гибриды/Крокодил/23-malina.png",
+      "image": "assets/mini/hybrids/05/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 5,
+      "name": "Клубникодил",
+      "source": "Гибриды/Крокодил/24-klubnika.png",
+      "image": "assets/mini/hybrids/05/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 5,
+      "name": "Смородинодил",
+      "source": "Гибриды/Крокодил/25-smorodina.png",
+      "image": "assets/mini/hybrids/05/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 5,
+      "name": "Крыжовникодил",
+      "source": "Гибриды/Крокодил/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/05/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 5,
+      "name": "Сливодил",
+      "source": "Гибриды/Крокодил/27-sliva.png",
+      "image": "assets/mini/hybrids/05/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 5,
+      "name": "Черникодил",
+      "source": "Гибриды/Крокодил/28-chernika.png",
+      "image": "assets/mini/hybrids/05/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 5,
+      "name": "Облепиходил",
+      "source": "Гибриды/Крокодил/29-oblepiha.png",
+      "image": "assets/mini/hybrids/05/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 5,
+      "name": "Мангодил",
+      "source": "Гибриды/Крокодил/30-mango.png",
+      "image": "assets/mini/hybrids/05/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 5,
+      "name": "Мандаринодил",
+      "source": "Гибриды/Крокодил/31-mandarin.png",
+      "image": "assets/mini/hybrids/05/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 6,
+      "name": "Персикопаха",
+      "source": "Гибриды/Черепаха/01-persik.png",
+      "image": "assets/mini/hybrids/06/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 6,
+      "name": "Арбузопаха",
+      "source": "Гибриды/Черепаха/02-arbuz.png",
+      "image": "assets/mini/hybrids/06/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 6,
+      "name": "Яблопаха",
+      "source": "Гибриды/Черепаха/03-yabloko.png",
+      "image": "assets/mini/hybrids/06/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 6,
+      "name": "Грушопаха",
+      "source": "Гибриды/Черепаха/04-grusha.png",
+      "image": "assets/mini/hybrids/06/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 6,
+      "name": "Ананапаха",
+      "source": "Гибриды/Черепаха/05-ananapakha.png",
+      "image": "assets/mini/hybrids/06/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 6,
+      "name": "Абрикопаха",
+      "source": "Гибриды/Черепаха/06-abrikos.png",
+      "image": "assets/mini/hybrids/06/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 6,
+      "name": "Виноградопаха",
+      "source": "Гибриды/Черепаха/07-vinograd.png",
+      "image": "assets/mini/hybrids/06/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 6,
+      "name": "Апельсинопаха",
+      "source": "Гибриды/Черепаха/08-apelsin.png",
+      "image": "assets/mini/hybrids/06/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 6,
+      "name": "Лимонопаха",
+      "source": "Гибриды/Черепаха/09-limon.png",
+      "image": "assets/mini/hybrids/06/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 6,
+      "name": "Лаймопаха",
+      "source": "Гибриды/Черепаха/10-laim.png",
+      "image": "assets/mini/hybrids/06/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 6,
+      "name": "Бананапаха",
+      "source": "Гибриды/Черепаха/11-banan.png",
+      "image": "assets/mini/hybrids/06/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 6,
+      "name": "Кивипаха",
+      "source": "Гибриды/Черепаха/12-kivi.png",
+      "image": "assets/mini/hybrids/06/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 6,
+      "name": "Кокопаха",
+      "source": "Гибриды/Черепаха/13-kokos.png",
+      "image": "assets/mini/hybrids/06/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 6,
+      "name": "Гранатопаха",
+      "source": "Гибриды/Черепаха/14-granat.png",
+      "image": "assets/mini/hybrids/06/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 6,
+      "name": "Хурмопаха",
+      "source": "Гибриды/Черепаха/15-hurma.png",
+      "image": "assets/mini/hybrids/06/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 6,
+      "name": "Финикопаха",
+      "source": "Гибриды/Черепаха/16-finik.png",
+      "image": "assets/mini/hybrids/06/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 6,
+      "name": "Дынепаха",
+      "source": "Гибриды/Черепаха/17-dynya.png",
+      "image": "assets/mini/hybrids/06/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 6,
+      "name": "Личипаха",
+      "source": "Гибриды/Черепаха/18-lichi.png",
+      "image": "assets/mini/hybrids/06/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 6,
+      "name": "Физалисопаха",
+      "source": "Гибриды/Черепаха/19-fizalis.png",
+      "image": "assets/mini/hybrids/06/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 6,
+      "name": "Рамбупаха",
+      "source": "Гибриды/Черепаха/20-rambutan.png",
+      "image": "assets/mini/hybrids/06/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 6,
+      "name": "Питахайпаха",
+      "source": "Гибриды/Черепаха/21-pitahaya.png",
+      "image": "assets/mini/hybrids/06/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 6,
+      "name": "Вишнепаха",
+      "source": "Гибриды/Черепаха/22-vishnya.png",
+      "image": "assets/mini/hybrids/06/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 6,
+      "name": "Малинопаха",
+      "source": "Гибриды/Черепаха/23-malina.png",
+      "image": "assets/mini/hybrids/06/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 6,
+      "name": "Клубникопаха",
+      "source": "Гибриды/Черепаха/24-klubnika.png",
+      "image": "assets/mini/hybrids/06/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 6,
+      "name": "Смородинопаха",
+      "source": "Гибриды/Черепаха/25-smorodina.png",
+      "image": "assets/mini/hybrids/06/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 6,
+      "name": "Крыжовникопаха",
+      "source": "Гибриды/Черепаха/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/06/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 6,
+      "name": "Сливопаха",
+      "source": "Гибриды/Черепаха/27-sliva.png",
+      "image": "assets/mini/hybrids/06/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 6,
+      "name": "Черникопаха",
+      "source": "Гибриды/Черепаха/28-chernika.png",
+      "image": "assets/mini/hybrids/06/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 6,
+      "name": "Облепихопаха",
+      "source": "Гибриды/Черепаха/29-oblepiha.png",
+      "image": "assets/mini/hybrids/06/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 6,
+      "name": "Мангопаха",
+      "source": "Гибриды/Черепаха/30-mango.png",
+      "image": "assets/mini/hybrids/06/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 6,
+      "name": "Мандаринопаха",
+      "source": "Гибриды/Черепаха/31-mandarin.png",
+      "image": "assets/mini/hybrids/06/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 7,
+      "name": "Персикозавр",
+      "source": "Гибриды/Тираннозавр/01-persik.png",
+      "image": "assets/mini/hybrids/07/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 7,
+      "name": "Арбузозавр",
+      "source": "Гибриды/Тираннозавр/02-arbuz.png",
+      "image": "assets/mini/hybrids/07/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 7,
+      "name": "Яблонозавр",
+      "source": "Гибриды/Тираннозавр/03-yabloko.png",
+      "image": "assets/mini/hybrids/07/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 7,
+      "name": "Грушозавр",
+      "source": "Гибриды/Тираннозавр/04-grusha.png",
+      "image": "assets/mini/hybrids/07/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 7,
+      "name": "Ананазавр",
+      "source": "Гибриды/Тираннозавр/05-ananas.png",
+      "image": "assets/mini/hybrids/07/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 7,
+      "name": "Абрикозавр",
+      "source": "Гибриды/Тираннозавр/06-abrikos.png",
+      "image": "assets/mini/hybrids/07/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 7,
+      "name": "Виноградозавр",
+      "source": "Гибриды/Тираннозавр/07-vinograd.png",
+      "image": "assets/mini/hybrids/07/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 7,
+      "name": "Апельсинозавр",
+      "source": "Гибриды/Тираннозавр/08-apelsin.png",
+      "image": "assets/mini/hybrids/07/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 7,
+      "name": "Лимонозавр",
+      "source": "Гибриды/Тираннозавр/09-limon.png",
+      "image": "assets/mini/hybrids/07/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 7,
+      "name": "Лаймозавр",
+      "source": "Гибриды/Тираннозавр/10-laim.png",
+      "image": "assets/mini/hybrids/07/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 7,
+      "name": "Бананаптор",
+      "source": "Гибриды/Тираннозавр/11-banan.png",
+      "image": "assets/mini/hybrids/07/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 7,
+      "name": "Кивизавр",
+      "source": "Гибриды/Тираннозавр/12-kivi.png",
+      "image": "assets/mini/hybrids/07/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 7,
+      "name": "Кокозавр",
+      "source": "Гибриды/Тираннозавр/13-kokos.png",
+      "image": "assets/mini/hybrids/07/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 7,
+      "name": "Гранатозавр",
+      "source": "Гибриды/Тираннозавр/14-granat.png",
+      "image": "assets/mini/hybrids/07/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 7,
+      "name": "Хурмозавр",
+      "source": "Гибриды/Тираннозавр/15-hurma.png",
+      "image": "assets/mini/hybrids/07/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 7,
+      "name": "Финикозавр",
+      "source": "Гибриды/Тираннозавр/16-finik.png",
+      "image": "assets/mini/hybrids/07/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 7,
+      "name": "Дынезавр",
+      "source": "Гибриды/Тираннозавр/17-dynya.png",
+      "image": "assets/mini/hybrids/07/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 7,
+      "name": "Личизавр",
+      "source": "Гибриды/Тираннозавр/18-lichi.png",
+      "image": "assets/mini/hybrids/07/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 7,
+      "name": "Физалисозавр",
+      "source": "Гибриды/Тираннозавр/19-fizalis.png",
+      "image": "assets/mini/hybrids/07/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 7,
+      "name": "Рамбузавр",
+      "source": "Гибриды/Тираннозавр/20-rambutan.png",
+      "image": "assets/mini/hybrids/07/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 7,
+      "name": "Питахайзавр",
+      "source": "Гибриды/Тираннозавр/21-pitahaya.png",
+      "image": "assets/mini/hybrids/07/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 7,
+      "name": "Вишнезавр",
+      "source": "Гибриды/Тираннозавр/22-vishnya.png",
+      "image": "assets/mini/hybrids/07/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 7,
+      "name": "Малинозавр",
+      "source": "Гибриды/Тираннозавр/23-malina.png",
+      "image": "assets/mini/hybrids/07/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 7,
+      "name": "Клубникозавр",
+      "source": "Гибриды/Тираннозавр/24-klubnika.png",
+      "image": "assets/mini/hybrids/07/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 7,
+      "name": "Смородинозавр",
+      "source": "Гибриды/Тираннозавр/25-smorodina.png",
+      "image": "assets/mini/hybrids/07/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 7,
+      "name": "Крыжовникозавр",
+      "source": "Гибриды/Тираннозавр/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/07/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 7,
+      "name": "Сливозавр",
+      "source": "Гибриды/Тираннозавр/27-sliva.png",
+      "image": "assets/mini/hybrids/07/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 7,
+      "name": "Черникозавр",
+      "source": "Гибриды/Тираннозавр/28-chernika.png",
+      "image": "assets/mini/hybrids/07/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 7,
+      "name": "Облепихозавр",
+      "source": "Гибриды/Тираннозавр/29-oblepiha.png",
+      "image": "assets/mini/hybrids/07/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 7,
+      "name": "Мангозавр",
+      "source": "Гибриды/Тираннозавр/30-mango.png",
+      "image": "assets/mini/hybrids/07/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 7,
+      "name": "Мандаринозавр",
+      "source": "Гибриды/Тираннозавр/31-mandarin.png",
+      "image": "assets/mini/hybrids/07/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 8,
+      "name": "Персиколоф",
+      "source": "Гибриды/Зауролоф/01-persik.png",
+      "image": "assets/mini/hybrids/08/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 8,
+      "name": "Арбузолоф",
+      "source": "Гибриды/Зауролоф/02-arbuz.png",
+      "image": "assets/mini/hybrids/08/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 8,
+      "name": "Яблолоф",
+      "source": "Гибриды/Зауролоф/03-yabloko.png",
+      "image": "assets/mini/hybrids/08/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 8,
+      "name": "Грушолоф",
+      "source": "Гибриды/Зауролоф/04-grusha.png",
+      "image": "assets/mini/hybrids/08/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 8,
+      "name": "Ананалоф",
+      "source": "Гибриды/Зауролоф/05-ananas.png",
+      "image": "assets/mini/hybrids/08/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 8,
+      "name": "Абриколоф",
+      "source": "Гибриды/Зауролоф/06-abrikos.png",
+      "image": "assets/mini/hybrids/08/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 8,
+      "name": "Виноградолоф",
+      "source": "Гибриды/Зауролоф/07-vinograd.png",
+      "image": "assets/mini/hybrids/08/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 8,
+      "name": "Апельсинолоф",
+      "source": "Гибриды/Зауролоф/08-apelsin.png",
+      "image": "assets/mini/hybrids/08/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 8,
+      "name": "Лимонолоф",
+      "source": "Гибриды/Зауролоф/09-limon.png",
+      "image": "assets/mini/hybrids/08/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 8,
+      "name": "Лаймолоф",
+      "source": "Гибриды/Зауролоф/10-laim.png",
+      "image": "assets/mini/hybrids/08/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 8,
+      "name": "Бананалоф",
+      "source": "Гибриды/Зауролоф/11-banan.png",
+      "image": "assets/mini/hybrids/08/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 8,
+      "name": "Кивилоф",
+      "source": "Гибриды/Зауролоф/12-kivi.png",
+      "image": "assets/mini/hybrids/08/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 8,
+      "name": "Коколоф",
+      "source": "Гибриды/Зауролоф/13-kokos.png",
+      "image": "assets/mini/hybrids/08/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 8,
+      "name": "Гранатолоф",
+      "source": "Гибриды/Зауролоф/14-granat.png",
+      "image": "assets/mini/hybrids/08/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 8,
+      "name": "Хурмолоф",
+      "source": "Гибриды/Зауролоф/15-hurma.png",
+      "image": "assets/mini/hybrids/08/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 8,
+      "name": "Финиколоф",
+      "source": "Гибриды/Зауролоф/16-finik.png",
+      "image": "assets/mini/hybrids/08/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 8,
+      "name": "Дынелоф",
+      "source": "Гибриды/Зауролоф/17-dynya.png",
+      "image": "assets/mini/hybrids/08/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 8,
+      "name": "Личилоф",
+      "source": "Гибриды/Зауролоф/18-lichi.png",
+      "image": "assets/mini/hybrids/08/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 8,
+      "name": "Физалисолоф",
+      "source": "Гибриды/Зауролоф/19-fizalis.png",
+      "image": "assets/mini/hybrids/08/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 8,
+      "name": "Рамбулоф",
+      "source": "Гибриды/Зауролоф/20-rambutan.png",
+      "image": "assets/mini/hybrids/08/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 8,
+      "name": "Питахайлоф",
+      "source": "Гибриды/Зауролоф/21-pitahaya.png",
+      "image": "assets/mini/hybrids/08/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 8,
+      "name": "Вишнелоф",
+      "source": "Гибриды/Зауролоф/22-vishnya.png",
+      "image": "assets/mini/hybrids/08/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 8,
+      "name": "Малинолоф",
+      "source": "Гибриды/Зауролоф/23-malina.png",
+      "image": "assets/mini/hybrids/08/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 8,
+      "name": "Клубниколоф",
+      "source": "Гибриды/Зауролоф/24-klubnika.png",
+      "image": "assets/mini/hybrids/08/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 8,
+      "name": "Смородинолоф",
+      "source": "Гибриды/Зауролоф/25-smorodina.png",
+      "image": "assets/mini/hybrids/08/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 8,
+      "name": "Крыжовниколоф",
+      "source": "Гибриды/Зауролоф/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/08/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 8,
+      "name": "Сливолоф",
+      "source": "Гибриды/Зауролоф/27-sliva.png",
+      "image": "assets/mini/hybrids/08/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 8,
+      "name": "Черниколоф",
+      "source": "Гибриды/Зауролоф/28-chernika.png",
+      "image": "assets/mini/hybrids/08/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 8,
+      "name": "Облепихолоф",
+      "source": "Гибриды/Зауролоф/29-oblepiha.png",
+      "image": "assets/mini/hybrids/08/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 8,
+      "name": "Манголоф",
+      "source": "Гибриды/Зауролоф/30-mango.png",
+      "image": "assets/mini/hybrids/08/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 8,
+      "name": "Мандаринолоф",
+      "source": "Гибриды/Зауролоф/31-mandarin.png",
+      "image": "assets/mini/hybrids/08/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 9,
+      "name": "Персиконда",
+      "source": "Гибриды/Анаконда/01-persikonda.png",
+      "image": "assets/mini/hybrids/09/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 9,
+      "name": "Арбузоконда",
+      "source": "Гибриды/Анаконда/02-arbuz.png",
+      "image": "assets/mini/hybrids/09/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 9,
+      "name": "Яблоконда",
+      "source": "Гибриды/Анаконда/03-yabloko.png",
+      "image": "assets/mini/hybrids/09/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 9,
+      "name": "Грушоконда",
+      "source": "Гибриды/Анаконда/04-grusha.png",
+      "image": "assets/mini/hybrids/09/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 9,
+      "name": "Ананасоконда",
+      "source": "Гибриды/Анаконда/05-ananas.png",
+      "image": "assets/mini/hybrids/09/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 9,
+      "name": "Абрикоконда",
+      "source": "Гибриды/Анаконда/06-abrikos.png",
+      "image": "assets/mini/hybrids/09/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 9,
+      "name": "Виноградоконда",
+      "source": "Гибриды/Анаконда/07-vinograd.png",
+      "image": "assets/mini/hybrids/09/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 9,
+      "name": "Апельсиноконда",
+      "source": "Гибриды/Анаконда/08-apelsin.png",
+      "image": "assets/mini/hybrids/09/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 9,
+      "name": "Лимоноконда",
+      "source": "Гибриды/Анаконда/09-limon.png",
+      "image": "assets/mini/hybrids/09/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 9,
+      "name": "Лаймоконда",
+      "source": "Гибриды/Анаконда/10-laim.png",
+      "image": "assets/mini/hybrids/09/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 9,
+      "name": "Бананаконда",
+      "source": "Гибриды/Анаконда/11-banan.png",
+      "image": "assets/mini/hybrids/09/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 9,
+      "name": "Кивиконда",
+      "source": "Гибриды/Анаконда/12-kivi.png",
+      "image": "assets/mini/hybrids/09/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 9,
+      "name": "Кококонда",
+      "source": "Гибриды/Анаконда/13-kokos.png",
+      "image": "assets/mini/hybrids/09/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 9,
+      "name": "Гранатоконда",
+      "source": "Гибриды/Анаконда/14-granat.png",
+      "image": "assets/mini/hybrids/09/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 9,
+      "name": "Хурмоконда",
+      "source": "Гибриды/Анаконда/15-hurma.png",
+      "image": "assets/mini/hybrids/09/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 9,
+      "name": "Финикоконда",
+      "source": "Гибриды/Анаконда/16-finik.png",
+      "image": "assets/mini/hybrids/09/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 9,
+      "name": "Дынеконда",
+      "source": "Гибриды/Анаконда/17-dynya.png",
+      "image": "assets/mini/hybrids/09/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 9,
+      "name": "Личиконда",
+      "source": "Гибриды/Анаконда/18-lichi.png",
+      "image": "assets/mini/hybrids/09/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 9,
+      "name": "Физалисоконда",
+      "source": "Гибриды/Анаконда/19-fizalis.png",
+      "image": "assets/mini/hybrids/09/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 9,
+      "name": "Рамбуконда",
+      "source": "Гибриды/Анаконда/20-rambutan.png",
+      "image": "assets/mini/hybrids/09/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 9,
+      "name": "Питахайконда",
+      "source": "Гибриды/Анаконда/21-pitahaya.png",
+      "image": "assets/mini/hybrids/09/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 9,
+      "name": "Вишнеконда",
+      "source": "Гибриды/Анаконда/22-vishnya.png",
+      "image": "assets/mini/hybrids/09/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 9,
+      "name": "Малиноконда",
+      "source": "Гибриды/Анаконда/23-malina.png",
+      "image": "assets/mini/hybrids/09/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 9,
+      "name": "Клубникоконда",
+      "source": "Гибриды/Анаконда/24-klubnika.png",
+      "image": "assets/mini/hybrids/09/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 9,
+      "name": "Смородиноконда",
+      "source": "Гибриды/Анаконда/25-smorodina.png",
+      "image": "assets/mini/hybrids/09/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 9,
+      "name": "Крыжовникоконда",
+      "source": "Гибриды/Анаконда/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/09/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 9,
+      "name": "Сливоконда",
+      "source": "Гибриды/Анаконда/27-sliva.png",
+      "image": "assets/mini/hybrids/09/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 9,
+      "name": "Черникоконда",
+      "source": "Гибриды/Анаконда/28-chernika.png",
+      "image": "assets/mini/hybrids/09/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 9,
+      "name": "Облепихоконда",
+      "source": "Гибриды/Анаконда/29-oblepiha.png",
+      "image": "assets/mini/hybrids/09/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 9,
+      "name": "Мангоконда",
+      "source": "Гибриды/Анаконда/30-mango.png",
+      "image": "assets/mini/hybrids/09/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 9,
+      "name": "Мандариноконда",
+      "source": "Гибриды/Анаконда/31-mandarin.png",
+      "image": "assets/mini/hybrids/09/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 10,
+      "name": "Персикотопс",
+      "source": "Гибриды/Трицератопс/01-persik.png",
+      "image": "assets/mini/hybrids/10/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 10,
+      "name": "Арбузотопс",
+      "source": "Гибриды/Трицератопс/02-arbuz.png",
+      "image": "assets/mini/hybrids/10/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 10,
+      "name": "Яблотопс",
+      "source": "Гибриды/Трицератопс/03-yabloko.png",
+      "image": "assets/mini/hybrids/10/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 10,
+      "name": "Грушотопс",
+      "source": "Гибриды/Трицератопс/04-grusha.png",
+      "image": "assets/mini/hybrids/10/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 10,
+      "name": "Ананатопс",
+      "source": "Гибриды/Трицератопс/05-ananas.png",
+      "image": "assets/mini/hybrids/10/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 10,
+      "name": "Абрикотопс",
+      "source": "Гибриды/Трицератопс/06-abrikos.png",
+      "image": "assets/mini/hybrids/10/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 10,
+      "name": "Виноградотопс",
+      "source": "Гибриды/Трицератопс/07-vinograd.png",
+      "image": "assets/mini/hybrids/10/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 10,
+      "name": "Апельсинотопс",
+      "source": "Гибриды/Трицератопс/08-apelsin.png",
+      "image": "assets/mini/hybrids/10/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 10,
+      "name": "Лимонотопс",
+      "source": "Гибриды/Трицератопс/09-limon.png",
+      "image": "assets/mini/hybrids/10/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 10,
+      "name": "Лаймотопс",
+      "source": "Гибриды/Трицератопс/10-laim.png",
+      "image": "assets/mini/hybrids/10/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 10,
+      "name": "Бананатопс",
+      "source": "Гибриды/Трицератопс/11-banan.png",
+      "image": "assets/mini/hybrids/10/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 10,
+      "name": "Кивитопс",
+      "source": "Гибриды/Трицератопс/12-kivi.png",
+      "image": "assets/mini/hybrids/10/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 10,
+      "name": "Кокотопс",
+      "source": "Гибриды/Трицератопс/13-kokos.png",
+      "image": "assets/mini/hybrids/10/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 10,
+      "name": "Гранатотопс",
+      "source": "Гибриды/Трицератопс/14-granat.png",
+      "image": "assets/mini/hybrids/10/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 10,
+      "name": "Хурмотопс",
+      "source": "Гибриды/Трицератопс/15-hurma.png",
+      "image": "assets/mini/hybrids/10/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 10,
+      "name": "Финикотопс",
+      "source": "Гибриды/Трицератопс/16-finik.png",
+      "image": "assets/mini/hybrids/10/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 10,
+      "name": "Дынетопс",
+      "source": "Гибриды/Трицератопс/17-dynya.png",
+      "image": "assets/mini/hybrids/10/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 10,
+      "name": "Личитопс",
+      "source": "Гибриды/Трицератопс/18-lichi.png",
+      "image": "assets/mini/hybrids/10/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 10,
+      "name": "Физалисотопс",
+      "source": "Гибриды/Трицератопс/19-fizalis.png",
+      "image": "assets/mini/hybrids/10/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 10,
+      "name": "Рамбутопс",
+      "source": "Гибриды/Трицератопс/20-rambutan.png",
+      "image": "assets/mini/hybrids/10/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 10,
+      "name": "Питахайтопс",
+      "source": "Гибриды/Трицератопс/21-pitahaya.png",
+      "image": "assets/mini/hybrids/10/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 10,
+      "name": "Вишнетопс",
+      "source": "Гибриды/Трицератопс/22-vishnya.png",
+      "image": "assets/mini/hybrids/10/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 10,
+      "name": "Малинотопс",
+      "source": "Гибриды/Трицератопс/23-malina.png",
+      "image": "assets/mini/hybrids/10/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 10,
+      "name": "Клубникотопс",
+      "source": "Гибриды/Трицератопс/24-klubnika.png",
+      "image": "assets/mini/hybrids/10/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 10,
+      "name": "Смородинотопс",
+      "source": "Гибриды/Трицератопс/25-smorodina.png",
+      "image": "assets/mini/hybrids/10/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 10,
+      "name": "Крыжовникотопс",
+      "source": "Гибриды/Трицератопс/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/10/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 10,
+      "name": "Сливотопс",
+      "source": "Гибриды/Трицератопс/27-sliva.png",
+      "image": "assets/mini/hybrids/10/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 10,
+      "name": "Черникотопс",
+      "source": "Гибриды/Трицератопс/28-chernika.png",
+      "image": "assets/mini/hybrids/10/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 10,
+      "name": "Облепихотопс",
+      "source": "Гибриды/Трицератопс/29-oblepiha.png",
+      "image": "assets/mini/hybrids/10/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 10,
+      "name": "Манготопс",
+      "source": "Гибриды/Трицератопс/30-mango.png",
+      "image": "assets/mini/hybrids/10/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 10,
+      "name": "Мандаринотопс",
+      "source": "Гибриды/Трицератопс/31-mandarin.png",
+      "image": "assets/mini/hybrids/10/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 11,
+      "name": "Персикодок",
+      "source": "Гибриды/Диплодок/01-persik.png",
+      "image": "assets/mini/hybrids/11/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 11,
+      "name": "Арбузодок",
+      "source": "Гибриды/Диплодок/02-arbuz.png",
+      "image": "assets/mini/hybrids/11/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 11,
+      "name": "Яблодок",
+      "source": "Гибриды/Диплодок/03-yabloko.png",
+      "image": "assets/mini/hybrids/11/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 11,
+      "name": "Грушодок",
+      "source": "Гибриды/Диплодок/04-grusha.png",
+      "image": "assets/mini/hybrids/11/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 11,
+      "name": "Ананадок",
+      "source": "Гибриды/Диплодок/05-ananas.png",
+      "image": "assets/mini/hybrids/11/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 11,
+      "name": "Абрикодок",
+      "source": "Гибриды/Диплодок/06-abrikos.png",
+      "image": "assets/mini/hybrids/11/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 11,
+      "name": "Виноградодок",
+      "source": "Гибриды/Диплодок/07-vinograd.png",
+      "image": "assets/mini/hybrids/11/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 11,
+      "name": "Апельсидок",
+      "source": "Гибриды/Диплодок/08-apelsin.png",
+      "image": "assets/mini/hybrids/11/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 11,
+      "name": "Лимонодок",
+      "source": "Гибриды/Диплодок/09-limon.png",
+      "image": "assets/mini/hybrids/11/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 11,
+      "name": "Лаймодок",
+      "source": "Гибриды/Диплодок/10-laim.png",
+      "image": "assets/mini/hybrids/11/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 11,
+      "name": "Бананадок",
+      "source": "Гибриды/Диплодок/11-banan.png",
+      "image": "assets/mini/hybrids/11/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 11,
+      "name": "Кивидок",
+      "source": "Гибриды/Диплодок/12-kivi.png",
+      "image": "assets/mini/hybrids/11/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 11,
+      "name": "Кокодок",
+      "source": "Гибриды/Диплодок/13-kokos.png",
+      "image": "assets/mini/hybrids/11/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 11,
+      "name": "Гранатодок",
+      "source": "Гибриды/Диплодок/14-granat.png",
+      "image": "assets/mini/hybrids/11/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 11,
+      "name": "Хурмодок",
+      "source": "Гибриды/Диплодок/15-hurma.png",
+      "image": "assets/mini/hybrids/11/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 11,
+      "name": "Финикодок",
+      "source": "Гибриды/Диплодок/16-finik.png",
+      "image": "assets/mini/hybrids/11/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 11,
+      "name": "Дынедок",
+      "source": "Гибриды/Диплодок/17-dynya.png",
+      "image": "assets/mini/hybrids/11/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 11,
+      "name": "Личидок",
+      "source": "Гибриды/Диплодок/18-lichi.png",
+      "image": "assets/mini/hybrids/11/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 11,
+      "name": "Физалисодок",
+      "source": "Гибриды/Диплодок/19-fizalis.png",
+      "image": "assets/mini/hybrids/11/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 11,
+      "name": "Рамбудок",
+      "source": "Гибриды/Диплодок/20-rambutan.png",
+      "image": "assets/mini/hybrids/11/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 11,
+      "name": "Питахайдок",
+      "source": "Гибриды/Диплодок/21-pitahaya.png",
+      "image": "assets/mini/hybrids/11/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 11,
+      "name": "Вишнедок",
+      "source": "Гибриды/Диплодок/22-vishnya.png",
+      "image": "assets/mini/hybrids/11/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 11,
+      "name": "Малинодок",
+      "source": "Гибриды/Диплодок/23-malina.png",
+      "image": "assets/mini/hybrids/11/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 11,
+      "name": "Клубникодок",
+      "source": "Гибриды/Диплодок/24-klubnika.png",
+      "image": "assets/mini/hybrids/11/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 11,
+      "name": "Смородинодок",
+      "source": "Гибриды/Диплодок/25-smorodina.png",
+      "image": "assets/mini/hybrids/11/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 11,
+      "name": "Крыжовникодок",
+      "source": "Гибриды/Диплодок/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/11/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 11,
+      "name": "Сливодок",
+      "source": "Гибриды/Диплодок/27-sliva.png",
+      "image": "assets/mini/hybrids/11/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 11,
+      "name": "Черникодок",
+      "source": "Гибриды/Диплодок/28-chernika.png",
+      "image": "assets/mini/hybrids/11/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 11,
+      "name": "Облепиходок",
+      "source": "Гибриды/Диплодок/29-oblepiha.png",
+      "image": "assets/mini/hybrids/11/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 11,
+      "name": "Мангодок",
+      "source": "Гибриды/Диплодок/30-mango.png",
+      "image": "assets/mini/hybrids/11/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 11,
+      "name": "Мандаринодок",
+      "source": "Гибриды/Диплодок/31-mandarin.png",
+      "image": "assets/mini/hybrids/11/31.webp"
+    },
+    {
+      "day": 1,
+      "month": 12,
+      "name": "Персикодактиль",
+      "source": "Гибриды/Птеродактиль/01-persik.png",
+      "image": "assets/mini/hybrids/12/01.webp"
+    },
+    {
+      "day": 2,
+      "month": 12,
+      "name": "Арбузодактиль",
+      "source": "Гибриды/Птеродактиль/02-arbuz.png",
+      "image": "assets/mini/hybrids/12/02.webp"
+    },
+    {
+      "day": 3,
+      "month": 12,
+      "name": "Яблодактиль",
+      "source": "Гибриды/Птеродактиль/03-yabloko.png",
+      "image": "assets/mini/hybrids/12/03.webp"
+    },
+    {
+      "day": 4,
+      "month": 12,
+      "name": "Грушодактиль",
+      "source": "Гибриды/Птеродактиль/04-grusha.png",
+      "image": "assets/mini/hybrids/12/04.webp"
+    },
+    {
+      "day": 5,
+      "month": 12,
+      "name": "Ананадактиль",
+      "source": "Гибриды/Птеродактиль/05-ananas.png",
+      "image": "assets/mini/hybrids/12/05.webp"
+    },
+    {
+      "day": 6,
+      "month": 12,
+      "name": "Абрикодактиль",
+      "source": "Гибриды/Птеродактиль/06-abrikos.png",
+      "image": "assets/mini/hybrids/12/06.webp"
+    },
+    {
+      "day": 7,
+      "month": 12,
+      "name": "Виноградодактиль",
+      "source": "Гибриды/Птеродактиль/07-vinograd.png",
+      "image": "assets/mini/hybrids/12/07.webp"
+    },
+    {
+      "day": 8,
+      "month": 12,
+      "name": "Апельсинодактиль",
+      "source": "Гибриды/Птеродактиль/08-apelsin.png",
+      "image": "assets/mini/hybrids/12/08.webp"
+    },
+    {
+      "day": 9,
+      "month": 12,
+      "name": "Лимонодактиль",
+      "source": "Гибриды/Птеродактиль/09-limon.png",
+      "image": "assets/mini/hybrids/12/09.webp"
+    },
+    {
+      "day": 10,
+      "month": 12,
+      "name": "Лаймодактиль",
+      "source": "Гибриды/Птеродактиль/10-laim.png",
+      "image": "assets/mini/hybrids/12/10.webp"
+    },
+    {
+      "day": 11,
+      "month": 12,
+      "name": "Бананадактиль",
+      "source": "Гибриды/Птеродактиль/11-banan.png",
+      "image": "assets/mini/hybrids/12/11.webp"
+    },
+    {
+      "day": 12,
+      "month": 12,
+      "name": "Кивидактиль",
+      "source": "Гибриды/Птеродактиль/12-kivi.png",
+      "image": "assets/mini/hybrids/12/12.webp"
+    },
+    {
+      "day": 13,
+      "month": 12,
+      "name": "Кокодактиль",
+      "source": "Гибриды/Птеродактиль/13-kokos.png",
+      "image": "assets/mini/hybrids/12/13.webp"
+    },
+    {
+      "day": 14,
+      "month": 12,
+      "name": "Гранатодактиль",
+      "source": "Гибриды/Птеродактиль/14-granat.png",
+      "image": "assets/mini/hybrids/12/14.webp"
+    },
+    {
+      "day": 15,
+      "month": 12,
+      "name": "Хурмодактиль",
+      "source": "Гибриды/Птеродактиль/15-hurma.png",
+      "image": "assets/mini/hybrids/12/15.webp"
+    },
+    {
+      "day": 16,
+      "month": 12,
+      "name": "Финикодактиль",
+      "source": "Гибриды/Птеродактиль/16-finik.png",
+      "image": "assets/mini/hybrids/12/16.webp"
+    },
+    {
+      "day": 17,
+      "month": 12,
+      "name": "Дынедактиль",
+      "source": "Гибриды/Птеродактиль/17-dynya.png",
+      "image": "assets/mini/hybrids/12/17.webp"
+    },
+    {
+      "day": 18,
+      "month": 12,
+      "name": "Личидактиль",
+      "source": "Гибриды/Птеродактиль/18-lichi.png",
+      "image": "assets/mini/hybrids/12/18.webp"
+    },
+    {
+      "day": 19,
+      "month": 12,
+      "name": "Физалисодактиль",
+      "source": "Гибриды/Птеродактиль/19-fizalis.png",
+      "image": "assets/mini/hybrids/12/19.webp"
+    },
+    {
+      "day": 20,
+      "month": 12,
+      "name": "Рамбудактиль",
+      "source": "Гибриды/Птеродактиль/20-rambutan.png",
+      "image": "assets/mini/hybrids/12/20.webp"
+    },
+    {
+      "day": 21,
+      "month": 12,
+      "name": "Питахайдактиль",
+      "source": "Гибриды/Птеродактиль/21-pitahaya.png",
+      "image": "assets/mini/hybrids/12/21.webp"
+    },
+    {
+      "day": 22,
+      "month": 12,
+      "name": "Вишнедактиль",
+      "source": "Гибриды/Птеродактиль/22-vishnya.png",
+      "image": "assets/mini/hybrids/12/22.webp"
+    },
+    {
+      "day": 23,
+      "month": 12,
+      "name": "Малинодактиль",
+      "source": "Гибриды/Птеродактиль/23-malina.png",
+      "image": "assets/mini/hybrids/12/23.webp"
+    },
+    {
+      "day": 24,
+      "month": 12,
+      "name": "Клубникодактиль",
+      "source": "Гибриды/Птеродактиль/24-klubnika.png",
+      "image": "assets/mini/hybrids/12/24.webp"
+    },
+    {
+      "day": 25,
+      "month": 12,
+      "name": "Смородинодактиль",
+      "source": "Гибриды/Птеродактиль/25-smorodina.png",
+      "image": "assets/mini/hybrids/12/25.webp"
+    },
+    {
+      "day": 26,
+      "month": 12,
+      "name": "Крыжовникодактиль",
+      "source": "Гибриды/Птеродактиль/26-kryzhovnik.png",
+      "image": "assets/mini/hybrids/12/26.webp"
+    },
+    {
+      "day": 27,
+      "month": 12,
+      "name": "Сливодактиль",
+      "source": "Гибриды/Птеродактиль/27-sliva.png",
+      "image": "assets/mini/hybrids/12/27.webp"
+    },
+    {
+      "day": 28,
+      "month": 12,
+      "name": "Черникодактиль",
+      "source": "Гибриды/Птеродактиль/28-chernika.png",
+      "image": "assets/mini/hybrids/12/28.webp"
+    },
+    {
+      "day": 29,
+      "month": 12,
+      "name": "Облепиходактиль",
+      "source": "Гибриды/Птеродактиль/29-oblepiha.png",
+      "image": "assets/mini/hybrids/12/29.webp"
+    },
+    {
+      "day": 30,
+      "month": 12,
+      "name": "Мангодактиль",
+      "source": "Гибриды/Птеродактиль/30-mango.png",
+      "image": "assets/mini/hybrids/12/30.webp"
+    },
+    {
+      "day": 31,
+      "month": 12,
+      "name": "Мандаринодактиль",
+      "source": "Гибриды/Птеродактиль/31-mandarin.png",
+      "image": "assets/mini/hybrids/12/31.webp"
+    }
+  ]
+}
